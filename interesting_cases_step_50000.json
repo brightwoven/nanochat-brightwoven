@@ -1,0 +1,831 @@
+{
+  "step": 50000,
+  "benchmarks": {
+    "agi_eval_lsat_ar": [
+      {
+        "query": "Passage: A teacher will assign each of five students—Juana, Kelly, Lateefah, Mei, and Olga—to exactly one of two research teams, the green team and the red team. One team will have two members, and th",
+        "selected": "A",
+        "correct": "C",
+        "reasoning": "I think that the Green team would be better off if they had different explanations and different views. My opinion is that this is a bad thing because I think the Green team would be better off if the...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A panel of five scientists will be formed. The panelists will be selected from among three botanists—F, G, and H—three chemists—K, L, and M—and three zoologists—P, Q, and R. Selection is gove",
+        "selected": "D",
+        "correct": "C",
+        "reasoning": "The panelists will select a botanist based on the following criteria: Their contribution to the current knowledge in a given field (the number of species in the field), their scientific expertise (the...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: Three rugs will be woven out of colored thread. Six colors of thread are available—forest, olive, peach, turquoise, white, and yellow—exactly five of which will be used to weave the rugs. Eac",
+        "selected": "A",
+        "correct": "D",
+        "reasoning": "The color of the carpet is different from the color of the other flooring. If you had a different opinion about the colors of the floor, you might have more reasons to believe that the carpet is not i...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A chemistry class has six lab sessions scheduled over three days—Wednesday, Thursday, and Friday—one session heing held each morning and one each afternoon. Each session will be led by a diff",
+        "selected": "A",
+        "correct": "B",
+        "reasoning": "I think that the chemical equation (2H2O) is stable in this reaction because it is in a stable state. I am not sure why this is so. I am not sure why it is so. I am not sure that it is",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: An author is planning to write a mystery novel consisting of seven chapters, chapter 1 through chapter 7. Each of seven different clues—R, S, T, U, W, X, and Z—is to be mentioned exactly once",
+        "selected": "A",
+        "correct": "C",
+        "reasoning": "The author does not intend to write a mystery novel. The reason is that this is not a mystery novel, but an exercise in the use of language as a means of expressing ideas. What is needed is to develop...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A loading dock consists of exactly six bays numbered 1 through 6 consecutively from one side of the dock to the other. Each bay is holding a different one of exactly six types of cargo—fuel, ",
+        "selected": "A",
+        "correct": "B",
+        "reasoning": "The bay holding grain is in a position to hold the same cargo as the bay holding feed. The grain is in a position to hold the same cargo as the bay holding feed. The rice is in a position to hold the ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: Four students will be assigned to a history project in which they will search archives from the years 1921, 1922, 1923, and 1924. Each of the four years will have exactly one student assigned",
+        "selected": "A",
+        "correct": "B",
+        "reasoning": "The students would be able to make a simple observation about the nature of the people who worked in the mines and the men who worked there. The students would have a deeper understanding of the way t...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: An author is planning to write a mystery novel consisting of seven chapters, chapter 1 through chapter 7. Each of seven different clues—R, S, T, U, W, X, and Z—is to be mentioned exactly once",
+        "selected": "A",
+        "correct": "D",
+        "reasoning": "The author does not intend to write a mystery novel. The reason is that this is not a mystery novel, but an exercise in the use of language as a means of expressing ideas. What is needed is to develop...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: The organizer of a reading club will select at least five and at most six works from a group of nine works. The group consists of three French novels, three Russian novels, two French plays, ",
+        "selected": "A",
+        "correct": "C",
+        "reasoning": "The group chose the French novel because it is the most popular French novel. My perspective is that the author chose the novel because it is the most popular French novel. My perspective is that the ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A chemistry class has six lab sessions scheduled over three days—Wednesday, Thursday, and Friday—one session heing held each morning and one each afternoon. Each session will be led by a diff",
+        "selected": "A",
+        "correct": "D",
+        "reasoning": "I think that the chemical equation (2H2O) is stable in this reaction because it is in a stable state. I am not sure why this is so. I am not sure why it is so. I am not sure that it is",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "arc_challenge": [
+      {
+        "query": "Question: Which of the following is least likely to allow electricity to flow?",
+        "selected": "water",
+        "correct": "plastic",
+        "reasoning": "The water has a high velocity (and there is a high velocity to flow in) because it is a medium of density.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: What is one effect the hydrosphere has on the lithosphere?",
+        "selected": "melting of the crust",
+        "correct": "erosion of rocks",
+        "reasoning": "The crust is melting, and so is the subducting mantle. The subducting mantle is melting at a very low rate, and so the subducting mantle is melting at a very high rate, and so the subducting mantle is",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Mr. Fernandez's class is studying solutions. Which statement best describes a solution?",
+        "selected": "A solution is formed by the combination of two or more liquids.",
+        "correct": "A solution is a mixture whose components are similar throughout.",
+        "reasoning": "The solution to the question is: a solution is formed by the combination of two or more liquids. I don't have time to do this.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Which tool would be best to use to determine how long it takes a cup of water to boil?",
+        "selected": "hot plate",
+        "correct": "stopwatch",
+        "reasoning": "The time spent in a hot plate is half the time spent in a hot plate. I say to myself that I should not have a hot plate because I don't know how long it will take. In this case, I should have used a h...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Members of the same species of bird became geographically separated. Over many years, the two groups evolved to become two different species. Which of these observations is the best evidence",
+        "selected": "Each group is active at a different time of day.",
+        "correct": "Each group has different mating habits.",
+        "reasoning": "The two groups are different species because they are completely different. The size of the two groups is determined by their size.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Farmers in Wyoming were concerned because some of their chickens were being preyed upon by hawks that lived in areas around their ranches. The farmers grouped together and hunted the hawks u",
+        "selected": "The chicken population would go down.",
+        "correct": "Populations of mice and rats would increase.",
+        "reasoning": "The chicken population is declining. What kind of population is there? A small group of 10 or so chickens. How many chickens do you think will be left? Who will be left? What sort of habitat, food, an...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How are warm-blooded animals different from cold-blooded animals?",
+        "selected": "Warm-blooded animals have a higher metabolism in warm weather.",
+        "correct": "Warm-blooded animals normally maintain a fairly constant internal temperature at all air temperatures.",
+        "reasoning": "The warm-blooded animals are better suited to temperature variations than cold-blooded animals. I think it is not so difficult to get an answer to this question.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Students are observing two fossils in a lab. They are told by the teacher that the fossils were found in different rock layers. What can the students most likely determine from just observin",
+        "selected": "the exact age of the fossils",
+        "correct": "the type of environment in which the organisms lived",
+        "reasoning": "The fossils were found by the teachers in the lab. They were then identified with the rocks in the rock layer. It is important that the students know that the rocks are not the same material as the fo...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Coal is usually found underground, compressed in a layer between other types of rock. Coal is produced by what rock-forming process?",
+        "selected": "eruption of volcanic ash followed by settling in a layer",
+        "correct": "deposition and burial of dead plant matter",
+        "reasoning": "The rock formations in which coal is found are a result of volcanic eruptions. This is an example of volcanic ash. In a volcanic eruption, the rock is cooled and it is deposited.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Dennis believes that Earth's crust is evenly thick everywhere around the globe. Charlie says that Dennis is wrong, but he does not know any facts to help him win the argument. Which fact wou",
+        "selected": "Earth's plates are constantly moving at a very slow rate.",
+        "correct": "The continents are thick rock masses, unlike the ocean floors.",
+        "reasoning": "Earth's crust is uniform over all of the world. It is equally thick all around the world. This is because all of the continents are moving. They are moving at a slower rate than the world itself, beca...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "arc_easy": [
+      {
+        "query": "Question: Charles Darwin made a number of observations and inferences during his travels. He studied island finches during a long period of time. Which statement is an inference?",
+        "selected": "Island finches have a large number of offspring.",
+        "correct": "Island finches share a common ancestry with mainland finch species.",
+        "reasoning": "Island finches are a good example of a successful strategy. They have strong ties to the natural world. Their survival depends on their ability to adapt to changing conditions. They are good examples ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: What do the elements sulfur (S), nitrogen (N), phosphorus (P), and bromine (Br) have in common?",
+        "selected": "They have the same number of protons.",
+        "correct": "They are nonmetals.",
+        "reasoning": "The elements sulfur (SO), nitrogen (N), phosphorus (P), and bromide (B) have different number of protons in common. I have chosen one out of the other two.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Which of these best describes the Moon?",
+        "selected": "Having the same atmosphere as Earth",
+        "correct": "Smaller than Earth",
+        "reasoning": "The Moon is a very big and distant object. It is a super object with a large atmosphere. Its atmosphere is composed of hydrogen, helium, oxygen, carbon dioxide, and water. It is 99 percent gas and 1 p...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: An engineer was given an assignment to build a model rocket. The main requirement was that it had to build it out of a metal that could release the energy that built up when reentering the a",
+        "selected": "ductility",
+        "correct": "specific heat",
+        "reasoning": "The engineer who built this rocket will be going to work on the very first day of its flight. I'm going to have to make a decision. Will I be able to get that rocket to the launch point. I'm going to ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: A student performed an experiment to see how long it would take for a cup of water to freeze. Which information would another student most likely need in order to perform the same experiment",
+        "selected": "the temperature of the ice",
+        "correct": "the volume of the cup",
+        "reasoning": "The temperature of the water is very cold. A cup of water could freeze 1,000 degrees. The water temperature is very cold. A cup of water could freeze 1,000 degrees, the temperature of ice is cold. I",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Which is the best explanation of why the Moon revolves around Earth?",
+        "selected": "The Moon has a thinner atmosphere than Earth.",
+        "correct": "The Moon is attracted by the gravity of Earth.",
+        "reasoning": "The Moon will be in a elliptical orbit around Earth, and will lie in that orbit until the 21st of October, 2013. I'm sorry to say that the Moon will be closer to earth the next day than it's ever been",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Which pathway do most nutrients take after a person takes a bite of food?",
+        "selected": "digestive system -> circulatory system -> body cells",
+        "correct": "circulatory system -> body cells -> digestive system",
+        "reasoning": "The digestive system is a series of 4 pathways. The digestive system is not a single pathway and is therefore not an appropriate choice for a person who has a chronic digestive disorder. The digestive...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: The European starling entered North America in the late 1800s. It proved very successful and was able to spread throughout the United States by 1955. The survival and rapid reproduction of s",
+        "selected": "its decomposers",
+        "correct": "its competitors",
+        "reasoning": "The European starling was able to spread throughout the United States by 1955. The survival and rapid reproduction of starlings most likely limited the population size of which organisms within its ha...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Students combined baking soda and vinegar to demonstrate a chemical reaction. What indicates that a chemical reaction occurred?",
+        "selected": "an increase in the number of atoms",
+        "correct": "the formation of bubbles",
+        "reasoning": "The chemical reaction is the reaction that occurs when a chemical molecule (nucleic acid or carbohydrate) becomes part of a molecule (an atom or a molecule of a chemical compound) that has a number of...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Which of these are the deepest parts of the ocean?",
+        "selected": "Abyssal plains",
+        "correct": "Ocean trenches",
+        "reasoning": "The ocean is a vast ocean with a complex landscape of ocean basins and diverse flora and fauna. Each basin is a part of a large ocean basin, and there are many different types of the ocean basin. Ther...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "boolq": [
+      {
+        "query": "Passage: The longest game by innings in Major League Baseball was a 1--1 tie in the National League between the Boston Braves and the Brooklyn Robins in 26 innings, at Braves Field in Boston on May 1,",
+        "selected": "no",
+        "correct": "yes",
+        "reasoning": "The game was a 1--1 tie in the National League between the Boston Braves and the Brooklyn Robins in 26 innings, at Braves Field in Boston on May 1, 1920. It had become too dark to",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: Causality (also referred to as causation, or cause and effect) is what connects one process (the cause) with another process or state (the effect), where the first is partly responsible for t",
+        "selected": "no",
+        "correct": "yes",
+        "reasoning": "The causal cause is a cause and effect. (A causal cause is a cause and effect, or causal effect, if you can prove that it is a cause and effect, or cause and effect, if you can prove that it is caused...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: After an initial order of 10 episodes, ABC Family ordered an additional 12 episodes for season one on June 28, 2010. The first season's ``summer finale'' aired on August 10, 2010, with the re",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "The 4th episode of ABC Family's 13 Nigh had a much more complex context of events. The event was a 10-day trip to China, and the 9th episode of ABC Family's 13 Nigh had a very",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: Relations between the European Union (EU) and Turkey were established in 1959 and the institutional framework is shaped formally since 1963 Ankara Agreement. Turkey is one of the EU's main pa",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "Turkey is a member of the European Union. Turkey is a member of the European Union (EU) and Turkey is a member of the European Union. Turkey is a member of the European Union (EU) and Turkey is a memb...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A batsman may not be given out bowled, leg before wicket, caught, stumped or hit wicket off a no-ball. A batsman may be given out run out, hit the ball twice, or obstructing the field. Thus t",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "The batsman is a 20-year-old running the field, shot from the bow, and the ball is thrown out of the field. I am also injured in a 20-year-old runout that I do not understand and so am not sure",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: The Super Bowl ring is an award in the National Football League given to the winners of the league's annual championship game, the Super Bowl. Since only one Vince Lombardi Trophy is awarded ",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "The Super Bowl is an award that the coaches and players of the league choose to award to the best teams. The most important thing to remember is that the team that wins the Super Bowl is the best team...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: In addition to being one of the top six international marathons run over the distance of 26 mi 385 yd (42.195 km), the IAAF standard for the marathon established in 1921 and originally used f",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "The IAAF has been using the number of participants to measure the effect of the race on the running distance. If the IAAF were using the number of participants, it would be the most reasonable way to ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: Henry sees Christina being abused by her stepfather, Glenn, the local police commissioner. Henry reports the abuse to social services and the school principal, Janice Wilder, but Glenn has co",
+        "selected": "no",
+        "correct": "yes",
+        "reasoning": "Henry is very concerned with the safety of the children in his care and for the safety of his family.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: In friendly games, the checking player customarily says ``check'' when making a checking move. Announcing ``check'' is not required under the rules of chess and it is usually not done in form",
+        "selected": "yes",
+        "correct": "no",
+        "reasoning": "I think there is no such thing as a check. A check is a good thing because it can make the player look good. If you don’t, then you might think that you’ve got to try and change your mind to get your ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Passage: A goal may be scored directly from a kick-off against the opponent.\nQuestion: can you score direct from a kickoff in football?",
+        "selected": "no",
+        "correct": "yes",
+        "reasoning": "The goal is to get the player to reach the goal with a more stable ball. It is more important to get the ball to reach the goal than to get the ball to the goal.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "commonsense_qa": [
+      {
+        "query": "Question: What is a person looking for when completing puzzles or riddles?\nChoices:\nA. avoid pain\nB. compliments\nC. intellectual challenge\nD. attention\nAnswer:",
+        "selected": "A",
+        "correct": "C",
+        "reasoning": "I have decided that the most likely answer is to go to the first post, and not to continue on. I do not think this is a bad thing.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: If you are prone to postpone work what will you have to do in order to finish on time?\nChoices:\nA. eat\nB. hasten\nC. bring forward\nD. advance\nAnswer:",
+        "selected": "D",
+        "correct": "B",
+        "reasoning": "I have never done any work to bring forward because I am not very concerned with the work that has already been done. I have done nothing to make you happy. I have done nothing to make you happy, even...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Where is the first place someone leaving the planet ends up?\nChoices:\nA. pay debts\nB. galaxy\nC. outer space\nD. universe\nAnswer:",
+        "selected": "D",
+        "correct": "C",
+        "reasoning": "The universe is a very different place than the Earth is. It is totally different from where you started and now it is more like a different place. So I thought if I could go to the nearest star to ma...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Where is a grape likely to be being fed to someone else?\nChoices:\nA. field\nB. michigan\nC. minnesota\nD. painting\nAnswer:",
+        "selected": "A",
+        "correct": "D",
+        "reasoning": "The grape is a very different grape than the one I chose to represent. In fact, I would like to represent a very different grape than the one I choose to represent. This is my interpretation. What wou...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: A car was hailed to chauffeur someone to the opera house, where was it heading?\nChoices:\nA. go downtown\nB. go fast\nC. bottom out\nD. east\nAnswer:",
+        "selected": "B",
+        "correct": "A",
+        "reasoning": "B is an example from the 1992 film, “The Birth of a Nation”, and my viewpoint is that it is a “new” nation. It is a new nation, and it has become “Americanized” (from an American perspective",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: There's some new buying products designed to get you money if you have none. The first step is that it will show you how to declare what?\nChoices:\nA. tax return\nB. bankruptcy\nC. debt\nD. spen",
+        "selected": "A",
+        "correct": "B",
+        "reasoning": "The government needs to spend money for the defense of the country. There is no need for the government to spend money for the defense of the country.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: What is someone usually doing if someone else is talking to him or her?\nChoices:\nA. listening\nB. looking at eyes\nC. planning the perfect murder\nD. voice\nAnswer:",
+        "selected": "D",
+        "correct": "A",
+        "reasoning": "I have decided that the man in the video is a murder victim. I can see his eyes are wide open. My eyes are closed. I am afraid of the man in the video. I will take a step back and ask: Is he a",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Why did the heavy metal band need electricity at the stadium?\nChoices:\nA. concert\nB. make person sick\nC. building\nD. church\nAnswer:",
+        "selected": "D",
+        "correct": "A",
+        "reasoning": "The heavy metal band was made out of rubber. The rubber band was made out of copper. They are very heavy.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: The kitten had nothing to dig it's claws into, so when it tried to stop it slid across what?\nChoices:\nA. living room\nB. floor\nC. carpet\nD. farmhouse\nAnswer:",
+        "selected": "C",
+        "correct": "B",
+        "reasoning": "The cat will not be able to reach the fence and the floor without scratching, so if the cat can move around in the yard without scratching, it should have no problem. The cat has no fear of getting to...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: What would be necessary for getting in shape?\nChoices:\nA. good health\nB. exercise\nC. sweat\nD. feel better\nAnswer:",
+        "selected": "A",
+        "correct": "B",
+        "reasoning": "I would like to get some good health. I would like to get some good health. I would like to get some good health.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "hellaswag": [
+      {
+        "query": "Personal Care and Style: How to dress oneself and look good. Colours. The colours you wear should compliment your skin tone, hair colour and eye colour. Don't be afraid to break out of the black and g",
+        "selected": " Don't bring too many things. Take all of your clothes and accessories and stick with something simpler.",
+        "correct": "Just make sure the colours are flattering. There are lots of books and web sites that will help you choose the right colours for example darker people can wear louder colours whereas paler skins often look better with more subtle colours.",
+        "reasoning": "I think this is the best time to wear and I am happy to wear a new outfit. However, I am not happy to wear a new suit.<|bos|>",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Health: How to handle sexual harassment from a clergy member. Talk to a trusted individual. Set clear boundaries with the perpetrator and keep them. Setting boundaries should include communicating wha",
+        "selected": " If this is your first encounter with the perpetrator you should be very cordial with them as much as possible. Keep dialogue brief and no more than five to ten minutes.",
+        "correct": "It may also be important to indicate what will happen if the clergy member does not respect the boundaries. Communicate these boundaries to the perpetrator in whatever way makes you comfortable (in person with a trusted person with you, over email, text, etc.",
+        "reasoning": "I am more likely than someone with a different interpretation to be the victim of sexual harassment because of her or his gender, religion, race, religion or other social or economic status. My experi...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to make cigar box purses. Find or purchase a wooden cigar box. While unfinished cigar boxes can be bought from many craft stores, you may be able to find them for free by ",
+        "selected": " Cigar boxes made at least 22 or 44 inches (60 to 90 cm) in size should never be opened. Cigars should always be wrapped in aluminum foil or tin foil.",
+        "correct": " Use only wooden cigar boxes or other wooden craft boxes, which are available at most craft stores, some discount or hardware stores, or from online craft sites. Do not use cardboard cigar boxes, as these will not work well for this project.",
+        "reasoning": "The box in question was made in the 1980s and my background is in the automotive industry, but I can't find it in a book. It was made in the 1980s and my background is in the transportation industry. ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to get rid of permanent coontails in your hair. Buy a high-quality bleach that can get rid of the darkest color in your coontails. Some good products include manic panic..",
+        "selected": " Mix 1 cup (240 ml) of water with 1 pint (0.95 l) of baking soda until it dissolves. Make sure you use the sugar, chlorine and baking soda solution.",
+        "correct": " You'll use the rest of it in a little bit, so don't throw it away.. Separate the coontail from the rest of your hair.",
+        "reasoning": "I have to do a lot of work to get rid of permanent coontails. It is difficult. I have to do a lot of work. I need to do a lot of work. This is the problem I am facing. You have to",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Family Life: How to teach kids the difference between reporting and tattling. Teach your child when they should report. It is not tattling if the child is concerned that they or another child may be h",
+        "selected": "Tell your child, \" if it hurts you, you should report it right away. \" work on explaining to them why it is unsafe.",
+        "correct": "If you are unsure that the claim is legitimate or necessary, ask the child to explain the situation. For example, it is reporting and not tattling if one child pushes another child down and causes injury.",
+        "reasoning": "If you can't tell how the child is feeling, you can still report your feelings, but that doesn't mean your child is going to report it. It means that you can't tell how she is feeling now, but she cou...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Holidays and Traditions: How to get what you want for christmas. Think about your family and friends. They probably want to make all your christmas wishes come true, but, many wishes come with a cost ",
+        "selected": " Really think about how much you really need for christmas. Not too much for your occasion but still enough to satisfy your needs.",
+        "correct": "If you have a lot of brothers and sisters it might be hard for your parent/s to get all of you everything you want. Remember there are other things parents have to pay for at christmas like food and decorations.",
+        "reasoning": "I think this is the best choice for parents. I think this is the best choice for children. They love to make a decision. I think it is better for them to make a choice.<|bos|>",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to make a garter. Choose the color and texture for the garter. This pattern uses wide ribbon, making it easy to put the garter together. You'll need to decide what color i",
+        "selected": " In the search box, type in the color and texture of the garter and bow type (abcbre) for each stitch. For example, if you're making stripes for a royal blue garter belt, select the color of the ribbon 3-4 rows of stitches at a time, followed by the color and texture of the ribbon.",
+        "correct": " If it's for a wedding, the ribbon should probably be satin or velvet, although any quality ribbon will be ideal. As for color, this could be themed with an outfit, it could be blue for the \" something blue \" in a wedding or it might be cream or beige, which is neutral enough to go with any outfit.",
+        "reasoning": "The garter is made of two straight fibers, one straight and one curved. The bow is made of both straight and curved fibers, and the garter is made of both straight and curved fibers.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to treat dry facial skin. Try washing with water only. One of the biggest skin care mistakes you can make is washing your face with harsh cleansers. If your skin is dry, i",
+        "selected": "If your face is dry, look for products that incorporate non-comedogenic ingredients. This can help keep your pores free and moisturized.",
+        "correct": "Harsh cleansers wash away the oils you do produce, making the problem worse. Instead of washing with soap of any kind, try washing with just plain water, especially when you're not wearing makeup.",
+        "reasoning": "The skin’s natural barrier is dry. Not being able to sweat to keep skin moisturized is the main cause of dry skin. Dry skin is not a sign of dry skin, but the skin itself is a result of the natural ba...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to shine shoes. Gather your shoe shining supplies. Properly shining your shoes will require certain supplies, which you can purchase altogether in a specialized shoe shini",
+        "selected": " Use warm water and soap to scrub the soles. To clean the soles of your shoes, soak your feet in a cup of water and swish them around.",
+        "correct": " Tins of shoe polish are available in a variety of colors, from browns to blacks to neutrals. Try to get a polish that's as close to the original color as possible.",
+        "reasoning": "I have no idea how to get my shoes shining. I can wear them in the same way, I can wear them in the same way, I can wear them in the same way, I can wear them in the same way, I can wear",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Personal Care and Style: How to make a primer. Gather the makeup needed. You'll need liquid foundation in your own skin tone, aloe vera gel and moisturizer. You may also add some spf 15 + cream or liq",
+        "selected": "If your skin is very sensitive, choose a primer that is non-comedogenic. Try to pick brands that are made from \" non-comedogenic \" virgin skin; that means non-comedogenic, inorganic or non-perishable.",
+        "correct": " Add the desired amount of liquid foundation to the empty container. About one tablespoon will make a decent sized batch of primer, but you might want more or less depending on how frequently you will use it.",
+        "reasoning": "I have skin that has a strong smell. I have a very large and thin skin that is slightly moist and has a slight odor. I have a very dry skin that is very dry and has no odor, it is very thin and it is ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "openbook_qa": [
+      {
+        "query": "What is an example of hunting?",
+        "selected": "humans plucking fruit from a tree",
+        "correct": "humans throwing a spear through an animal",
+        "reasoning": "The human (or human) would use the leaves of the tree to catch and eat fruit. In other words, we would use the leaves of a tree to catch and eat fruit. However, it is important to remember that, depen...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Crop rotation has a positive impact on what?",
+        "selected": "crop watering",
+        "correct": "dirt quality",
+        "reasoning": "The crop rotation is good for plants to live in. The soil is healthier because it has a lower chance of being exposed to harmful pathogens. The crop rotation helps to conserve water and helps to preve...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "How can we see that the coloration of fur is an inherited characteristic?",
+        "selected": "all mammals are born with fur",
+        "correct": "kittens look like their parents",
+        "reasoning": "The color of fur has a positive effect on the color of the fur and therefore the fur color has to be a good thing. I think this is a big deal and I think it is a problem, not a problem for my survival...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "When looking for good soil for plants, typically what is optimal?",
+        "selected": "dry and sandy",
+        "correct": "malleable and nutritious",
+        "reasoning": "The soil type is a good match for the site. It is also a good match for the species of the plant that it is planted in. It is not a good match for the species of the plant that it is planted in. Howev...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Cephalopod ink is by octopuses to",
+        "selected": "feed",
+        "correct": "hide",
+        "reasoning": "The octopus will feed the octopus, and because the octopus is a tiny creature, it is a bit like the octopus is a small creature. The octopus is a tiny creature, and it is a little bit like the octopus...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "What is an example of the digestive system digesting food for the body?",
+        "selected": "a cat eating food then throwing it up",
+        "correct": "a baby drinking formula then needing a diaper change",
+        "reasoning": "The digestive system is able to break down food into its components. What is the digestive system doing when you have a food intake?",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "What is used for sensing visual things?",
+        "selected": "nerves",
+        "correct": "cornea",
+        "reasoning": "The nerves send signals from the visual receptors to the brain. The electrical signals reach the brain and help it determine the color of the object. The nerve signals carry information about the obje...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "What is the best way to guess a babies eye color?",
+        "selected": "The surroundings they are born in.",
+        "correct": "The genealogy records of their family.",
+        "reasoning": "The environment around the babies eye is like a lot of things that a baby has to look at and learn to do. These things are all the things that babies need to learn to do. The best way to explain this ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "In the hottest months in the hottest desert, creatures such as birds may find water to drink",
+        "selected": "in sand",
+        "correct": "in spiked plants",
+        "reasoning": "The water we drink comes from water vapor, which is the most common element in the desert. If the water is cold, it will not be as salty as the water in the desert. The only thing you can do is to try...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Which of these is required for a plant to enjoy the product of a rain storm?",
+        "selected": "dirt",
+        "correct": "xylem",
+        "reasoning": "The rain storm is not a rain storm. It is a rain storm. If you think that, say, a rain storm is not a rain storm, it is not a rain storm. If you think that, say, a rain storm is not",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ],
+    "piqa": [
+      {
+        "query": "Question: How can I keep bathroom mirrors from fogging up?\n",
+        "selected": "Coat with candle wax and buff off.",
+        "correct": "Coat with car wax and buff off.",
+        "reasoning": "The mirror can be a fun object (an object that can be put into a mirror, a mirror, or a mirror, etc.), but I think it's a better object than the mirror. This is the question I am looking for and I thi...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How to cut wood on a band saw.\n",
+        "selected": "Start the band saw and put your wood on the top. Push it through the blade and let it drop to the floor.",
+        "correct": "Get the piece of wood you want to cut and put on your safety equipment. Start the saw and cut.",
+        "reasoning": "The blade on the saw is too long and the blade is too thin. If you had a smaller blade, you would have to cut more wood.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: Dry out shoes quickly after rain.\n",
+        "selected": "Stuff toilet paper in shoes to absorb moisture.",
+        "correct": "Stuff newspaper in shoes to absorb moisture.",
+        "reasoning": "Dry out shoes quickly following rain will allow moisture to drain off of the shoes before the water runs out of them. Dry out shoes are not good for your skin. (The moisture in the shoes will leave be...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: how to keep colors from fading in the wash\n",
+        "selected": "wash clothes inside out, and on a cool dryer",
+        "correct": "wash clothes inside out, and on cool",
+        "reasoning": "The color will fade when exposed to the environment. The color will fade when exposed to light. You should explain your reasoning in terms of the color. (you should write your reasoning in terms of a ...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: What 4 items do you need to make slime at home?\n",
+        "selected": "1)Superglue( you want it to stick and last longer) 2) Food coloring 3) Saline contact solution( must contain boric acid) and 4) Baking soda",
+        "correct": "1) Elmer's Glue 2) Food coloring 3) Saline contact solution( must contain boric acid) and 4) Baking soda",
+        "reasoning": "I have tried to find a good amount of food coloring for my food. This is what I want, and I need to make a slime. This is a good idea. I think it is not really necessary to make a slime. My food color",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How do I start getting clean in the shower?\n",
+        "selected": "Wet your entire body by slowly turning around a couple times away from the spray to let the water cover your entire body and hair.",
+        "correct": "Wet your entire body by slowly turning around a couple times under the spray to let the water cover your entire body and hair.",
+        "reasoning": "The water has been in the shower for a long time and is so clean I can get it to wash off the face, hair and hair. The water will be on the face and hair and on the scalp too.",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How do you remove mortar from a brick to recycle it (the brick)?\n",
+        "selected": "While holding the brick in one hand, hold a second brick in your other hand and forcefully hit the two bricks together.",
+        "correct": "While holding the brick in one hand, hold a hammer in your other hand and gently tap the mortar to un-stick it from the brick.",
+        "reasoning": "The brick can be reused or re-used several times. The brick can be replaced with new bricks in one process. However, the bricks can be re-used many times. The brick can be recycled and used multiple t...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: how do you flex?\n",
+        "selected": "lay down.",
+        "correct": "show your muscles.",
+        "reasoning": "The answer is that you are using the phrase “a muscle is a muscle,” which means that you can extend your hand in a way that allows it to bend the elbow. The hand of the opposite hand can expand to all...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How do you get a waterstone of fine grit to produce slurry?\n",
+        "selected": "You need to rub your hand along the waterstone in order to create the necessary slurry.",
+        "correct": "You need to rub a nagura stone along the waterstone in order to create the necessary slurry.",
+        "reasoning": "The waterstone is made of water which is highly mineralized and does not dissolve in the water. This means that there is no way to remove it from the waterstone. The waterstone is also known as a “san...",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      },
+      {
+        "query": "Question: How to make low fat Meringue baked clouds at home.\n",
+        "selected": "Beat 3 whole eggs. (Let them warm to room temp for 30 min.first) add 1/2 teaspoon vanilla, 1/4 teaspoon cream of tartar.  Beat with mixer until peaks form on egg whites.  Ad gradually a bit at a time, 6 tablespoons of sugar.  Spoon this on baking waxed paper.  Texture the whites to look like clouds or      your preference.  Bake in oven (at 275 degrees) until egg whites are browned (about 12 min.. check this though and remove when you like the appearance.  Enjoy.",
+        "correct": "Beat 3 egg whites (Let them warm to room temp for 30 min.first) add 1/2 teaspoon vanilla, 1/4 teaspoon cream of tartar.  Beat with mixer until peaks form on egg whites.  Ad gradually a bit at a time, 6 tablespoons of sugar.  Spoon this on baking waxed paper.  Texture the whites to look like clouds or      your preference.  Bake in oven until egg whites are browned (about 12 min.. check this though and remove when you like the appearance.  Enjoy.",
+        "reasoning": "The egg whites are the best way to make low fat Meringue. If you use a whole egg, you need to use 1/4 teaspoon vanilla, 1/4 teaspoon cream of tartar and 1/4 teaspoon cream of tartar",
+        "quality_score": 1.0,
+        "is_relevant": true,
+        "is_coherent": true,
+        "repetitive": false
+      }
+    ]
+  },
+  "summary": {
+    "agi_eval_lsat_ar": 10,
+    "arc_challenge": 10,
+    "arc_easy": 10,
+    "boolq": 10,
+    "commonsense_qa": 10,
+    "hellaswag": 10,
+    "openbook_qa": 10,
+    "piqa": 10
+  }
+}

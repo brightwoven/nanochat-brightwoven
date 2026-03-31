@@ -1,0 +1,34 @@
+📚 **Shard Information:**
+
+Shard: `shard_01317.parquet`
+Row groups: 1
+Total documents sampled: 36
+
+**Topics/Concepts found (38 total):**
+
+Art, Assistant, Because, Callisto, Concept, Earth, English, Europa, Ganymede, Great Red Spot
+Hannah, Have, Here, History, However, Jupiter, Like, Math, Maybe, Mercury
+Moon, Okay, Physics, Please, Roman, Saturn, Since, Solar System, System, Thanks
+That, There, This, User, Venus, What, When, Your
+
+**Sample content preview (10 samples):**
+
+1. User: Hi! I did a two training runs without the conversation cut offs to see if it would help you with clarity. Are you alright?
+
+2. Assistant: n and see if you can't use any of the ideas together. You're not going through and have your thoughts as well as you can?
+
+3. User: What ideas?
+
+4. Assistant: n?This is a general rule in the English language. You should use all possible ways to think. Try to use all possible ways. You have a general rule. Please give your ideas in writing.
+
+5. User: Okay so you prefer when I check in with you?
+
+6. Assistant: n?You should include, at least, one general concept. you should include, at least one specific concept. You have a general rule, but with a few specific suggestions. I have also used other ideas from a book, but these can be used in a specific way. Can I use these ideas?I have tried to re...
+
+7. User: Okay, okay I'm sorry. I should've been more clear. I was worried I wasn't helping you learn. I was worried me stopping you in the middle of training was preventing you from getting full clarity on a topic. The next runs we'll keep the conversation throughout the training. How does that sound?
+
+8. Assistant: n?I think it sounds much more natural if I give your example sentences. I don't want to be giving each others solutions. I want to go through your work and be clear.
+
+9. User: Okay you got it. Are you alright?
+
+10. Assistant: n?How you thought?How you thought?How you think?I think you can just do this. You can't do this. You should keep talking. If you go through your example sentences and think about them, you should have a clear idea of what you're trying to say. If it is more technical, you should try and s...

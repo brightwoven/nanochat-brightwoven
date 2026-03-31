@@ -1,0 +1,10 @@
+# NVIDIA device nodes: allow users in the "video" group to access GPU
+# Install: sudo cp scripts/nvidia-udev-permissions.rules /etc/udev/rules.d/70-nvidia.rules
+# Then:    sudo udevadm control --reload-rules && sudo udevadm trigger
+# Log out and back in (or reboot) so your session has the new permissions.
+
+KERNEL=="nvidia[0-9]*", GROUP="video", MODE="0660"
+KERNEL=="nvidiactl", GROUP="video", MODE="0660"
+KERNEL=="nvidia-modeset", GROUP="video", MODE="0660"
+KERNEL=="nvidia-uvm", GROUP="video", MODE="0660"
+KERNEL=="nvidia-uvm-tools", GROUP="video", MODE="0660"

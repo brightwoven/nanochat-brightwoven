@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+rustbpe/target/
+dev-ignore/
+report.md
+eval_bundle/
+
+# --- Security & local artifacts (do not publish) ---
+# Training API shared secret (lives under collaborative_journals/shared/)
+**/.training_secret
+collaborative_journals/shared/.training_secret
+
+# Checkpoints, cached data, benchmark dumps, wandb (large + can leak run metadata)
+.cache-nanochat/
+wandb/
+
+# Methodology-only public repo: weight files (always ignore if they land in the tree)
+*.pt
+*.pt.bak
+
+# Optional: uncomment if you keep checkpoint *directories* inside the repo tree
+# checkpoints/
+# d12/
+
+# Methodology-only: full step-keyed transcripts stay local (see PUBLISHING_AND_SECURITY.md §1)
+# Phase summaries, indices, and CURATED_CHECKIN_METHODOLOGY still commit as methodology.
+collaborative_journals/shared/training_chat_checkin_step_*.md
+collaborative_journals/shared/training_conversation_step_*.md
+collaborative_journals/shared/training_chat_checkin_*_run.md
+collaborative_journals/shared/training_conversation_step_*_full.md
+collaborative_journals/shared/training_conversation_step_*_summary.md
+collaborative_journals/shared/training_conversation_step_*_analysis.md

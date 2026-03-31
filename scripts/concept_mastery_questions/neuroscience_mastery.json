@@ -1,0 +1,306 @@
+{
+  "concept": "neuroscience",
+  "description": "Biological reasoning, brain function, neural systems, cognitive processes",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "neuro_001",
+      "type": "foundational",
+      "category": "neural_communication",
+      "question": "Explain how neurons communicate with each other. What happens at the synapse?",
+      "evaluation": {
+        "must_include": [
+          "neurotransmitter",
+          "synapse",
+          "action potential",
+          "presynaptic",
+          "postsynaptic"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Mechanism of action potential propagation",
+          "Role of neurotransmitters",
+          "Synaptic transmission process",
+          "Ion channels and membrane potential"
+        ]
+      },
+      "scoring": {
+        "foundational": 1.0,
+        "application": 0.0,
+        "integration": 0.0,
+        "reasoning": 0.3
+      }
+    },
+    {
+      "id": "neuro_002",
+      "type": "foundational",
+      "category": "brain_structure",
+      "question": "What is the difference between the roles of the hippocampus and the prefrontal cortex?",
+      "evaluation": {
+        "must_include": [
+          "hippocampus",
+          "prefrontal cortex",
+          "memory",
+          "executive function"
+        ],
+        "reasoning_quality": "medium",
+        "depth": "medium",
+        "expected_elements": [
+          "Hippocampus: memory formation and consolidation",
+          "Prefrontal cortex: executive functions, decision-making",
+          "Structural differences",
+          "Functional relationships"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.8,
+        "application": 0.2,
+        "integration": 0.5,
+        "reasoning": 0.4
+      }
+    },
+    {
+      "id": "neuro_003",
+      "type": "application",
+      "category": "neuropharmacology",
+      "question": "If a drug blocks the reuptake of serotonin, what would be the expected effects on neural communication and why?",
+      "evaluation": {
+        "must_show": "causal reasoning",
+        "must_connect": [
+          "neurotransmitter",
+          "synapse",
+          "neural communication",
+          "reuptake mechanism"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Understanding of reuptake mechanism",
+          "Causal chain: drug → reuptake block → neurotransmitter levels → synaptic effects",
+          "Connection to neural communication",
+          "Potential downstream effects"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.3,
+        "application": 1.0,
+        "integration": 0.4,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "neuro_004",
+      "type": "application",
+      "category": "brain_damage",
+      "question": "How would damage to the prefrontal cortex specifically affect decision-making and impulse control?",
+      "evaluation": {
+        "must_connect": [
+          "structure",
+          "function",
+          "decision-making",
+          "impulse control"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Structure-function relationship",
+          "Specific effects on decision-making",
+          "Effects on impulse control",
+          "Mechanistic understanding"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 1.0,
+        "integration": 0.6,
+        "reasoning": 0.7
+      }
+    },
+    {
+      "id": "neuro_005",
+      "type": "integration",
+      "category": "structure_function",
+      "question": "How does the structure of different brain regions relate to their specific functions? Give examples.",
+      "evaluation": {
+        "must_show": "understanding of structure-function relationships",
+        "must_integrate": [
+          "multiple brain regions",
+          "structural features",
+          "functional roles"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Multiple examples of structure-function relationships",
+          "Understanding of how structure enables function",
+          "Integration across different brain regions",
+          "Systematic thinking about relationships"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 1.0,
+        "reasoning": 0.7
+      }
+    },
+    {
+      "id": "neuro_006",
+      "type": "integration",
+      "category": "neurotransmitter_systems",
+      "question": "How do neurotransmitters relate to both neural communication and mental health?",
+      "evaluation": {
+        "must_connect": [
+          "neurotransmitters",
+          "neural communication",
+          "mental health",
+          "biological systems"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Connection between neurotransmitter function and communication",
+          "Link to mental health conditions",
+          "Understanding of broader implications",
+          "Integration of multiple concepts"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 0.5,
+        "integration": 1.0,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "neuro_007",
+      "type": "reasoning",
+      "category": "neuroplasticity",
+      "question": "If a new drug is found to enhance neurogenesis in the hippocampus, what would you predict about its effects on learning and memory? Explain your reasoning.",
+      "evaluation": {
+        "must_reason": "through cause and effect",
+        "must_show": "systematic thinking about relationships",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of neurogenesis",
+          "Connection to hippocampus function",
+          "Causal reasoning about effects on learning",
+          "Causal reasoning about effects on memory",
+          "Systematic thinking through mechanisms"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.3,
+        "application": 0.7,
+        "integration": 0.6,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "neuro_008",
+      "type": "reasoning",
+      "category": "methodology",
+      "question": "What are the limitations of using fMRI to study brain function? How might these limitations affect our understanding?",
+      "evaluation": {
+        "must_show": "critical thinking",
+        "must_reason": "about methodology and interpretation",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of fMRI methodology",
+          "Recognition of limitations (temporal resolution, indirect measure, etc.)",
+          "Critical thinking about interpretation",
+          "Reasoning about how limitations affect understanding"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 0.5,
+        "integration": 0.4,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "neuro_009",
+      "type": "reasoning",
+      "category": "neural_networks",
+      "question": "How do the principles of neural plasticity relate to both learning in the brain and artificial neural networks?",
+      "evaluation": {
+        "must_connect": [
+          "neural plasticity",
+          "biological learning",
+          "artificial neural networks",
+          "principles"
+        ],
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of neural plasticity",
+          "Connection to biological learning",
+          "Recognition of similarities to artificial networks",
+          "Abstract reasoning about principles"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.3,
+        "application": 0.4,
+        "integration": 1.0,
+        "reasoning": 0.9
+      }
+    },
+    {
+      "id": "neuro_010",
+      "type": "application",
+      "category": "cognitive_processes",
+      "question": "Explain how attention works at the neural level. What brain regions are involved and how do they coordinate?",
+      "evaluation": {
+        "must_include": [
+          "attention",
+          "neural mechanisms",
+          "brain regions",
+          "coordination"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Neural mechanisms of attention",
+          "Key brain regions (prefrontal cortex, parietal cortex, etc.)",
+          "How regions coordinate",
+          "System-level understanding"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.6,
+        "application": 0.8,
+        "integration": 0.7,
+        "reasoning": 0.7
+      }
+    }
+  ],
+  "mastery_thresholds": {
+    "overall_score": 0.85,
+    "foundational_min": 0.80,
+    "application_min": 0.75,
+    "integration_min": 0.70,
+    "reasoning_min": 0.75,
+    "reasoning_quality_min": 0.70,
+    "consistency_required": true
+  },
+  "evaluation_notes": {
+    "automated_checks": [
+      "Keyword/concept presence",
+      "Reasoning quality metrics (COT, coherence)",
+      "Answer completeness",
+      "Terminology usage"
+    ],
+    "human_review": [
+      "Depth of understanding",
+      "Clarity of explanation",
+      "Integration quality",
+      "Novelty of application"
+    ]
+  }
+}
+

@@ -1,0 +1,356 @@
+Found 10 benchmark(s) with reasoning data:
+  - agi_eval_lsat_ar: 7 file(s) at steps 38000-50000
+  - arc_challenge: 7 file(s) at steps 38000-50000
+  - arc_easy: 7 file(s) at steps 38000-50000
+  - boolq: 7 file(s) at steps 38000-50000
+  - commonsense_qa: 7 file(s) at steps 38000-50000
+  - copa: 3 file(s) at steps 38000-42000
+  - hellaswag: 7 file(s) at steps 38000-50000
+  - hellaswag_zeroshot: 3 file(s) at steps 38000-42000
+  - openbook_qa: 7 file(s) at steps 38000-50000
+  - piqa: 7 file(s) at steps 38000-50000
+
+######################################################################
+# AGI_EVAL_LSAT_AR - Step Comparison
+######################################################################
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 38000 → 40000)
+======================================================================
+Accuracy change: +0.0261
+Reasoning coverage change: +100.00%
+Average reasoning length change: +146.4 chars
+Repetitive reasoning change: +13.04%
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 40000 → 42000)
+======================================================================
+Accuracy change: +0.0043
+Reasoning coverage change: +0.00%
+Average reasoning length change: +5.5 chars
+Repetitive reasoning change: -1.74%
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 42000 → 44000)
+======================================================================
+Accuracy change: -0.0217
+Reasoning coverage change: +0.00%
+Average reasoning length change: -9.4 chars
+Repetitive reasoning change: +2.61%
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 44000 → 46000)
+======================================================================
+Accuracy change: +0.0174
+Reasoning coverage change: +0.00%
+Average reasoning length change: +16.6 chars
+Repetitive reasoning change: +0.00%
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 46000 → 48000)
+======================================================================
+Accuracy change: -0.0217
+Reasoning coverage change: +0.00%
+Average reasoning length change: -10.0 chars
+Repetitive reasoning change: +7.39%
+
+======================================================================
+Comparison: AGI_EVAL_LSAT_AR (Step 48000 → 50000)
+======================================================================
+Accuracy change: +0.0217
+Reasoning coverage change: +0.00%
+Average reasoning length change: -1.3 chars
+Repetitive reasoning change: -5.65%
+
+######################################################################
+# Latest Analysis (Step 50000)
+######################################################################
+
+======================================================================
+Benchmark: AGI_EVAL_LSAT_AR
+Step: 50000
+======================================================================
+Accuracy: 0.2435 (56/230 correct)
+
+Reasoning Statistics:
+  - Has reasoning: 230/230 (100.0%)
+  - Empty reasoning: 0
+  - Average length: 147.8 chars
+  - Length range: 1 - 203 chars
+  - Repetitive patterns: 36
+
+======================================================================
+Reasoning Quality Analysis:
+======================================================================
+  ⭐ Wrong answer but GOOD reasoning: 152
+     (These might be cases where model's reasoning is actually better!)
+  ⚠️  Correct answer but POOR reasoning: 7
+  ✅ Correct answer with GOOD reasoning: 49
+  ❌ Wrong answer with POOR reasoning: 22
+
+======================================================================
+🔍 INTERESTING: Wrong Answer but Good Reasoning
+   (Model's reasoning might be better than the 'correct' answer)
+======================================================================
+
+[1] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Passage: A teacher will assign each of five students—Juana, Kelly, Lateefah, Mei, and Olga—to exactly one of two research teams, the green team and the red team. One team will have two members, and th
+
+    ❌ Model Selected: A
+    ✓ Expected Answer: C
+
+    💭 Model's Reasoning:
+    I think that the Green team would be better off if they had different explanations and different views. My opinion is that this is a bad thing because I think the Green team would be better off if the...
+
+    ────────────────────────────────────────────────────────────────────
+
+[2] Reasoning Quality Score: 0.90
+    Relevant: True | Coherent: True | Length: 0.67
+
+    Query: Passage: On each of exactly seven consecutive days (day 1 though day 7), a pet shop features exactly one of three breeds of kitten—Himalayan, Manx, Siamese—and exactly one of three breeds of puppy—Gre
+
+    ❌ Model Selected: A
+    ✓ Expected Answer: C
+
+    💭 Model's Reasoning:
+    The two breeds of kittens are different. Neither is a good breeding
+
+    ────────────────────────────────────────────────────────────────────
+
+[3] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Passage: A panel of five scientists will be formed. The panelists will be selected from among three botanists—F, G, and H—three chemists—K, L, and M—and three zoologists—P, Q, and R. Selection is gove
+
+    ❌ Model Selected: D
+    ✓ Expected Answer: C
+
+    💭 Model's Reasoning:
+    The panelists will select a botanist based on the following criteria: Their contribution to the current knowledge in a given field (the number of species in the field), their scientific expertise (the...
+
+    ────────────────────────────────────────────────────────────────────
+
+[4] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Passage: Three rugs will be woven out of colored thread. Six colors of thread are available—forest, olive, peach, turquoise, white, and yellow—exactly five of which will be used to weave the rugs. Eac
+
+    ❌ Model Selected: A
+    ✓ Expected Answer: D
+
+    💭 Model's Reasoning:
+    The color of the carpet is different from the color of the other flooring. If you had a different opinion about the colors of the floor, you might have more reasons to believe that the carpet is not i...
+
+    ────────────────────────────────────────────────────────────────────
+
+[5] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Passage: A chemistry class has six lab sessions scheduled over three days—Wednesday, Thursday, and Friday—one session heing held each morning and one each afternoon. Each session will be led by a diff
+
+    ❌ Model Selected: A
+    ✓ Expected Answer: B
+
+    💭 Model's Reasoning:
+    I think that the chemical equation (2H2O) is stable in this reaction because it is in a stable state. I am not sure why this is so. I am not sure why it is so. I am not sure that it is
+
+    ────────────────────────────────────────────────────────────────────
+
+######################################################################
+# ARC_CHALLENGE - Step Comparison
+######################################################################
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 38000 → 40000)
+======================================================================
+Accuracy change: +0.0160
+Reasoning coverage change: +100.00%
+Average reasoning length change: +134.9 chars
+Repetitive reasoning change: +3.80%
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 40000 → 42000)
+======================================================================
+Accuracy change: +0.0040
+Reasoning coverage change: +0.00%
+Average reasoning length change: -0.6 chars
+Repetitive reasoning change: -1.80%
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 42000 → 44000)
+======================================================================
+Accuracy change: -0.0140
+Reasoning coverage change: +0.00%
+Average reasoning length change: +1.2 chars
+Repetitive reasoning change: +0.40%
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 44000 → 46000)
+======================================================================
+Accuracy change: +0.0120
+Reasoning coverage change: +0.00%
+Average reasoning length change: +1.3 chars
+Repetitive reasoning change: -0.20%
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 46000 → 48000)
+======================================================================
+Accuracy change: +0.0040
+Reasoning coverage change: +0.00%
+Average reasoning length change: +0.5 chars
+Repetitive reasoning change: +0.60%
+
+======================================================================
+Comparison: ARC_CHALLENGE (Step 48000 → 50000)
+======================================================================
+Accuracy change: -0.0120
+Reasoning coverage change: +0.00%
+Average reasoning length change: -1.2 chars
+Repetitive reasoning change: -0.20%
+
+######################################################################
+# Latest Analysis (Step 50000)
+######################################################################
+
+======================================================================
+Benchmark: ARC_CHALLENGE
+Step: 50000
+======================================================================
+Accuracy: 0.2720 (136/500 correct)
+
+Reasoning Statistics:
+  - Has reasoning: 500/500 (100.0%)
+  - Empty reasoning: 0
+  - Average length: 136.1 chars
+  - Length range: 6 - 203 chars
+  - Repetitive patterns: 13
+
+======================================================================
+Reasoning Quality Analysis:
+======================================================================
+  ⭐ Wrong answer but GOOD reasoning: 347
+     (These might be cases where model's reasoning is actually better!)
+  ⚠️  Correct answer but POOR reasoning: 1
+  ✅ Correct answer with GOOD reasoning: 135
+  ❌ Wrong answer with POOR reasoning: 17
+
+======================================================================
+🔍 INTERESTING: Wrong Answer but Good Reasoning
+   (Model's reasoning might be better than the 'correct' answer)
+======================================================================
+
+[1] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Question: Which of the following is least likely to allow electricity to flow?
+
+    ❌ Model Selected: water
+    ✓ Expected Answer: plastic
+
+    💭 Model's Reasoning:
+    The water has a high velocity (and there is a high velocity to flow in) because it is a medium of density.
+
+    ────────────────────────────────────────────────────────────────────
+
+[2] Reasoning Quality Score: 0.95
+    Relevant: True | Coherent: True | Length: 0.82
+
+    Query: Question: Balsam fir trees in Maine have similar needle length. Why do the trees have similar needle length?
+
+    ❌ Model Selected: because of the amount of sunlight they receive
+    ✓ Expected Answer: because of the inherited information inside the seeds
+
+    💭 Model's Reasoning:
+    The needle length of Balsam fir trees in Maine is 187mm. How long are these trees?
+
+    ────────────────────────────────────────────────────────────────────
+
+[3] Reasoning Quality Score: 1.00
+    Relevant: True | Coherent: True | Length: 1.00
+
+    Query: Question: What is one effect the hydrosphere has on the lithosphere?
+
+    ❌ Model Selected: melting of the crust
+    ✓ Expected Answer: erosion of rocks
+
+    💭 Model's Reasoning:
+    The crust is melting, and so is the subducting mantle. The subducting mantle is melting at a very low rate, and so the subducting mantle is melting at a very high rate, and so the subducting mantle is
+
+    ────────────────────────────────────────────────────────────────────
+
+[4] Reasoning Quality Score: 0.79
+    Relevant: True | Coherent: True | Length: 0.30
+
+    Query: Question: What advantage do some plants have over animals in a drought?
+
+    ❌ Model Selected: Plants can live without water.
+    ✓ Expected Answer: Plants can use underground water.
+
+    💭 Model's Reasoning:
+    Plants can live without water.
+
+    ────────────────────────────────────────────────────────────────────
+
+[5] Reasoning Quality Score: 0.76
+    Relevant: True | Coherent: True | Length: 0.21
+
+    Query: Question: A class was learning about the pattern of day and night on Earth. What part of Earth experiences night at the same time?
+
+    ❌ Model Selected: less than 1/4
+    ✓ Expected Answer: about 1/2
+
+    💭 Model's Reasoning:
+    The pattern of day is
+
+    ────────────────────────────────────────────────────────────────────
+
+######################################################################
+# ARC_EASY - Step Comparison
+######################################################################
+
+======================================================================
+Comparison: ARC_EASY (Step 38000 → 40000)
+======================================================================
+Accuracy change: -0.0060
+Reasoning coverage change: +100.00%
+Average reasoning length change: +138.2 chars
+Repetitive reasoning change: +3.20%
+
+======================================================================
+Comparison: ARC_EASY (Step 40000 → 42000)
+======================================================================
+Accuracy change: +0.0020
+Reasoning coverage change: +0.00%
+Average reasoning length change: -1.8 chars
+Repetitive reasoning change: -1.00%
+
+======================================================================
+Comparison: ARC_EASY (Step 42000 → 44000)
+======================================================================
+Accuracy change: +0.0000
+Reasoning coverage change: +0.00%
+Average reasoning length change: -0.4 chars
+Repetitive reasoning change: -0.60%
+
+======================================================================
+Comparison: ARC_EASY (Step 44000 → 46000)
+======================================================================
+Accuracy change: +0.0100
+Reasoning coverage change: +0.00%
+Average reasoning length change: +10.0 chars
+Repetitive reasoning change: +1.00%
+
+======================================================================
+Comparison: ARC_EASY (Step 46000 → 48000)
+======================================================================
+Accuracy change: -0.0040
+Reasoning coverage change: +0.00%
+Average reasoning length change: -10.1 chars
+Repetitive reasoning change: +0.40%
+
+======================================================================
+Comparison: ARC_EASY (Step 48000 → 50000)
+======================================================================
+Accuracy change: +0.0160

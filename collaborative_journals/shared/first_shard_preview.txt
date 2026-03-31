@@ -1,0 +1,15 @@
+📚 **Training Data Preview:**
+
+The first shard you'll be learning from is: `shard_00000.parquet`
+It contains 52 row groups, with 1024 documents in the first row group.
+
+**Topics/Concepts you'll encounter:**
+Abolition, Accelerate, According, Additionally, Advisory Board, African, Alves, American Western, Analysis, Another, Apple, Approach, Archaeological Guides, Archaeologists Trace, Article, As William, Barry Cunliffe, Basically, Battle, Bergisches Land, Besides, Boeing, Boston, Both, British, Britons, Brussels, Central German Uplands, Chapter, Chippewa, Chippewa Lullaby, Concept, Consequently, Continued, Cost, Culture, December, Deep, Definition, Desire, Diode, Discoveries, Entire, Equality, Every, Excavations, Flivver Ten Million, Ford Model, Freedom, From
+
+(and 128 more topics: Function, Furthermore, General Agreement, Geologically, George Bristow, Germany, Getting, Government, Governments, Gradually Mr, Harvard, Helm, High Court, History, Hornburg, However, Human, In The Two Towers, India, Isengard, Jack Moore, January, Jersey, John Thaw, Judges, Kile Smith, La Marquanderie, Large, Le Yaudet, Legislature, Less, Liner, Little Weirworld, Many, Maps, Metal, Method, Michelle Magorian, Mike Fawkes, Model, Morannon, More, Most, Much, Multiple, Native American, Nick Robinson, North, Nothing, Novels)
+(... and 78 additional topics)
+
+**Sample content preview:**
+1. Shipment & Transport-Sea, Air, Rail, Road, Pipeline The mode of transportation is an important consideration when planning the shipment process. Besides the costs, the urgency of the shipment, the val...
+2. 12. Definition — In this Part, unless the context otherwise requires, “the State” includes the Government and Parliament of India and the Government and the Legislature of each of the States and all l...
+3. Gúthwinë was the sword that belonged to Éomer. It was borne by him at the Battle of the Hornburg, and presumably at the Battle of the Pelennor Fields and the battle before Morannon. In Old English, Gú...

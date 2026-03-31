@@ -1,0 +1,374 @@
+{
+  "concept": "syntax",
+  "description": "Sentence structure, grammatical rules, phrase structure, dependency relationships, constituency, parsing, and linguistic syntax",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "syntax_001",
+      "type": "foundational",
+      "category": "sentence_structure",
+      "question": "Explain the basic components of a sentence. What are the roles of subjects, predicates, and objects? How do they work together?",
+      "evaluation": {
+        "must_include": [
+          "subject",
+          "predicate",
+          "object",
+          "sentence structure",
+          "grammatical roles"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Definition of subject, predicate, and object",
+          "How these components relate to each other",
+          "Basic sentence structure patterns",
+          "Grammatical relationships"
+        ]
+      },
+      "scoring": {
+        "foundational": 1.0,
+        "application": 0.0,
+        "integration": 0.3,
+        "reasoning": 0.4
+      }
+    },
+    {
+      "id": "syntax_002",
+      "type": "foundational",
+      "category": "phrase_structure",
+      "question": "What are the main types of phrases in English syntax? Explain noun phrases, verb phrases, and prepositional phrases. How do they function within sentences?",
+      "evaluation": {
+        "must_include": [
+          "noun phrase",
+          "verb phrase",
+          "prepositional phrase",
+          "phrase structure",
+          "constituency"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Definition of each phrase type",
+          "How phrases are structured",
+          "How phrases function in sentences",
+          "Constituency relationships"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.9,
+        "application": 0.3,
+        "integration": 0.4,
+        "reasoning": 0.5
+      }
+    },
+    {
+      "id": "syntax_003",
+      "type": "application",
+      "category": "parsing",
+      "question": "Analyze the sentence: 'The cat that was sleeping on the mat suddenly jumped.' Identify the main clause, subordinate clause, and explain how they are connected syntactically.",
+      "evaluation": {
+        "must_show": "understanding of clause structure and subordination",
+        "must_connect": [
+          "main clause",
+          "subordinate clause",
+          "relative clause",
+          "syntactic connection",
+          "parsing"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Identification of main clause",
+          "Identification of subordinate/relative clause",
+          "How clauses are connected",
+          "Syntactic analysis of the structure"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 1.0,
+        "integration": 0.5,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "syntax_004",
+      "type": "application",
+      "category": "word_order",
+      "question": "Why is the sentence 'The quickly dog ran' ungrammatical, while 'The dog ran quickly' is grammatical? Explain the rules governing adverb placement in English.",
+      "evaluation": {
+        "must_connect": [
+          "word order",
+          "adverb placement",
+          "grammaticality",
+          "syntactic rules",
+          "adjunct"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Understanding of adverb placement rules",
+          "Why certain positions are ungrammatical",
+          "Syntactic constraints on word order",
+          "Adjunct vs modifier distinctions"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 1.0,
+        "integration": 0.6,
+        "reasoning": 0.7
+      }
+    },
+    {
+      "id": "syntax_005",
+      "type": "integration",
+      "category": "syntax_semantics",
+      "question": "How does syntax relate to semantics? Give examples of how sentence structure affects meaning, such as how word order changes interpretation.",
+      "evaluation": {
+        "must_show": "understanding of connections between syntax and semantics",
+        "must_integrate": [
+          "syntax",
+          "semantics",
+          "word order",
+          "meaning",
+          "interpretation"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Connection between syntactic structure and meaning",
+          "Examples of how syntax affects semantics",
+          "Word order and meaning relationships",
+          "Integration of syntactic and semantic analysis"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.6,
+        "application": 0.7,
+        "integration": 1.0,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "syntax_006",
+      "type": "integration",
+      "category": "dependency_constituency",
+      "question": "Compare dependency grammar and constituency grammar. How do they differ in analyzing sentence structure? When might one approach be more useful than the other?",
+      "evaluation": {
+        "must_connect": [
+          "dependency grammar",
+          "constituency grammar",
+          "sentence analysis",
+          "syntactic relationships",
+          "parsing"
+        ],
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of dependency grammar",
+          "Understanding of constituency grammar",
+          "Differences between approaches",
+          "When each approach is useful",
+          "Integration of different syntactic theories"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 1.0,
+        "reasoning": 0.9
+      }
+    },
+    {
+      "id": "syntax_007",
+      "type": "reasoning",
+      "category": "ambiguity",
+      "question": "The sentence 'I saw the man with binoculars' is syntactically ambiguous. Explain the two possible interpretations and how the syntax allows for both meanings. Walk through your reasoning step by step.",
+      "evaluation": {
+        "must_reason": "through syntactic ambiguity and parsing",
+        "must_show": "systematic thinking about structural ambiguity",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Identification of both interpretations",
+          "Syntactic analysis of each interpretation",
+          "How syntax allows ambiguity",
+          "Step-by-step reasoning through the ambiguity"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 0.8,
+        "integration": 0.7,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "syntax_008",
+      "type": "reasoning",
+      "category": "movement",
+      "question": "What are the limitations of simple phrase structure rules? When do we need concepts like movement or transformation? Give examples of constructions that require these more complex syntactic mechanisms.",
+      "evaluation": {
+        "must_show": "critical thinking about syntactic theory limitations",
+        "must_reason": "about when simple rules break down",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of phrase structure rule limitations",
+          "When movement/transformation is needed",
+          "Examples of complex constructions",
+          "Critical thinking about syntactic mechanisms"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 0.5,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "syntax_009",
+      "type": "reasoning",
+      "category": "cross_linguistic",
+      "question": "How does English syntax differ from languages with different word orders, such as Japanese (SOV) or Arabic (VSO)? What does this tell us about universal vs language-specific syntactic principles?",
+      "evaluation": {
+        "must_connect": [
+          "word order",
+          "cross-linguistic variation",
+          "universal grammar",
+          "language-specific rules",
+          "syntactic principles"
+        ],
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of different word orders",
+          "Comparison with English",
+          "Universal vs language-specific principles",
+          "Integration of cross-linguistic knowledge"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.7,
+        "integration": 1.0,
+        "reasoning": 0.9
+      }
+    },
+    {
+      "id": "syntax_010",
+      "type": "application",
+      "category": "agreement",
+      "question": "Explain subject-verb agreement in English. Why does 'The dogs runs' sound wrong, while 'The dogs run' is correct? What syntactic principles govern this?",
+      "evaluation": {
+        "must_include": [
+          "subject-verb agreement",
+          "number",
+          "grammatical agreement",
+          "syntactic rules",
+          "morphology"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Understanding of agreement rules",
+          "Why agreement is necessary",
+          "Syntactic principles governing agreement",
+          "Connection between syntax and morphology"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.7,
+        "application": 0.9,
+        "integration": 0.8,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "syntax_011",
+      "type": "foundational",
+      "category": "parts_of_speech",
+      "question": "What are the main parts of speech in English syntax? Explain how nouns, verbs, adjectives, and adverbs function syntactically within sentences.",
+      "evaluation": {
+        "must_include": [
+          "noun",
+          "verb",
+          "adjective",
+          "adverb",
+          "parts of speech",
+          "syntactic function"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Definition of each part of speech",
+          "Syntactic functions of each",
+          "How they combine in sentences",
+          "Grammatical relationships"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.9,
+        "application": 0.2,
+        "integration": 0.3,
+        "reasoning": 0.4
+      }
+    },
+    {
+      "id": "syntax_012",
+      "type": "integration",
+      "category": "syntax_pragmatics",
+      "question": "How does syntax interact with pragmatics? Give examples of how sentence structure can be used to convey emphasis, focus, or different pragmatic meanings.",
+      "evaluation": {
+        "must_show": "understanding of syntax-pragmatics interface",
+        "must_integrate": [
+          "syntax",
+          "pragmatics",
+          "emphasis",
+          "focus",
+          "information structure"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Connection between syntax and pragmatics",
+          "Examples of syntactic focus/emphasis",
+          "How structure conveys pragmatic meaning",
+          "Integration of syntactic and pragmatic analysis"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 1.0,
+        "reasoning": 0.8
+      }
+    }
+  ],
+  "mastery_thresholds": {
+    "overall_score": 0.85,
+    "foundational_min": 0.80,
+    "application_min": 0.75,
+    "integration_min": 0.70,
+    "reasoning_min": 0.75,
+    "reasoning_quality_min": 0.70,
+    "consistency_required": true
+  },
+  "evaluation_notes": {
+    "automated_checks": [
+      "Keyword/concept presence",
+      "Reasoning quality metrics (COT, coherence)",
+      "Answer completeness",
+      "Terminology usage"
+    ],
+    "human_review": [
+      "Depth of understanding",
+      "Clarity of explanation",
+      "Integration quality",
+      "Novelty of application"
+    ]
+  }
+}
+

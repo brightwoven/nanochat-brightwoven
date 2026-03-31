@@ -1,0 +1,16 @@
+======================================================================
+Concept Freezing Status Report
+======================================================================
+
+Current Training State
+
+ℹ️  Concept Freezing Status: Not Checked Yet
+
+Concept freezing not checked yet (only checked at final step)
+
+Note: Concept freezing is currently only evaluated at the final
+      training step. To see freezing status, wait until training
+      completes or check a completed training run.
+
+Recommendation: Consider enabling periodic freezing checks
+                during training (not just at the end)

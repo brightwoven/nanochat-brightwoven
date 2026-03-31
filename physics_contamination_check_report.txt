@@ -1,0 +1,586 @@
+================================================================================
+COMPREHENSIVE PHYSICS DATA CONTAMINATION CHECK
+================================================================================
+
+📁 Found 8586 parquet files
+🔍 Checking for contamination...
+
+================================================================================
+FILENAME CHECK
+================================================================================
+
+⚠️  Found 44 files with suspicious filenames:
+  - shard_00000_10 reasons some kids arent rea.parquet
+    Patterns: kids
+  - shard_00000_anecdotal tales of the soviet .parquet
+    Patterns: anecdotal, tale
+  - shard_00004_legal definition of family vio.parquet
+    Patterns: legal
+  - shard_00004_stunts and tricks.parquet
+    Patterns: stunt
+  - shard_00005_antislavery movement in americ.parquet
+    Patterns: antislavery, slave
+  - shard_00010_from the 13th century till the.parquet
+    Patterns: 13th century, century
+  - shard_00013_39th north carolina infantry r.parquet
+    Patterns: infantry
+  - shard_00014_kids will make a clay sculptur.parquet
+    Patterns: kids
+  - shard_00094_roman being drawn into disadva.parquet
+    Patterns: roman
+  - shard_00199_roman being drawn into disadva.parquet
+    Patterns: roman
+  - shard_00281_later in the century new ideas.parquet
+    Patterns: century
+  - shard_00325_this essay has been submitted .parquet
+    Patterns: essay
+  - shard_00337_for many years a reading of 14.parquet
+    Patterns: reading
+  - shard_00359_lead by example when your kids.parquet
+    Patterns: kids
+  - shard_00373_this essay has been submitted .parquet
+    Patterns: essay
+  - shard_00375_i just finished rereading the .parquet
+    Patterns: reading
+  - shard_00399_essay writing skills can be ac.parquet
+    Patterns: essay
+  - shard_00413_guest essay by chuck wiese met.parquet
+    Patterns: essay
+  - shard_00440_roman historians mention a man.parquet
+    Patterns: roman
+  - shard_00464_in the seventeenth century iss.parquet
+    Patterns: century
+  ... and 24 more
+
+================================================================================
+CONTENT CHECK
+================================================================================
+
+📊 Sampling 21 files for content check...
+
+
+📄 File 1/8586: shard_00000_10 reasons some kids arent rea.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'medieval': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'battle'
+    Preview: 10 REASONS SOME KIDS AREN’T READY FOR KINDERGARTEN
+- He Has a Late Birthday – Depending on when your child’s birthday is and where it falls in relation to the cut-off date for kindergarten enrollment in your school district, your child could potentially be one of the youngest members of his class an...
+    Keyword: 'war'
+    Preview: 10 REASONS SOME KIDS AREN’T READY FOR KINDERGARTEN
+- He Has a Late Birthday – Depending on when your child’s birthday is and where it falls in relation to the cut-off date for kindergarten enrollment in your school district, your child could potentially be one of the youngest members of his class an...
+  📚 Physics keywords found: 11 unique
+
+📄 File 2/8586: shard_00000_anecdotal tales of the soviet .parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'roman': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'anecdotal tales': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'movie': 1 occurrence(s)
+     - 'film': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: ANECDOTAL TALES OF THE SOVIET ERA
+In this chapter anecdotes are gathered which relate to the Soviet period but, unlike the oral jokes in Chapters 1 through 8, meet the traditional definition of an anecdote rather than the one applied to the oral jokes during the Soviet period. These are short storie...
+    Keyword: 'roman'
+    Preview: ANECDOTAL TALES OF THE SOVIET ERA
+In this chapter anecdotes are gathered which relate to the Soviet period but, unlike the oral jokes in Chapters 1 through 8, meet the traditional definition of an anecdote rather than the one applied to the oral jokes during the Soviet period. These are short storie...
+  📚 Physics keywords found: 9 unique
+
+📄 File 37/8586: shard_00004_legal definition of family vio.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'legal definition': 1 occurrence(s)
+     - 'family violence': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'legal definition'
+    Preview: Domestic Violence is a pattern of abusive behavior in which a person uses coercion, harassment, deception, humiliation, manipulation, and/or force in order to establish and maintain power and control over that person’s intimate partner or former intimate partner.
+Perpetrators use economic/financial,...
+    Keyword: 'family violence'
+    Preview: Domestic Violence is a pattern of abusive behavior in which a person uses coercion, harassment, deception, humiliation, manipulation, and/or force in order to establish and maintain power and control over that person’s intimate partner or former intimate partner.
+Perpetrators use economic/financial,...
+  📚 Physics keywords found: 3 unique
+
+📄 File 38/8586: shard_00004_stunts and tricks.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'stunts and tricks': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: STUNTS AND TRICKS
+You Can't Write
+Players: 1 or more
+Tell your friends that you'll give them a pencil and paper, nothing will be done to hamper their hands, they can sit at a table to write, but they still will not be able to write a simple word like Tennessee. Before you let the victims start, let ...
+    Keyword: 'battle'
+    Preview: STUNTS AND TRICKS
+You Can't Write
+Players: 1 or more
+Tell your friends that you'll give them a pencil and paper, nothing will be done to hamper their hands, they can sit at a table to write, but they still will not be able to write a simple word like Tennessee. Before you let the victims start, let ...
+  📚 Physics keywords found: 8 unique
+
+📄 File 40/8586: shard_00005_antislavery movement in americ.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'slavery': 1 occurrence(s)
+     - 'antislavery': 1 occurrence(s)
+     - 'civil war': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'bible': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'slavery'
+    Preview: ANTISLAVERY MOVEMENT IN AMERICA:
+By: Max J. Kohler
+The institution of negro slavery in America has been traced back to the suggestion of a pillar of the Church, Las Casas, who proposed it as a substitute for the enslavement of the American Indians, since the latter were being rapidly exterminated by...
+    Keyword: 'antislavery'
+    Preview: ANTISLAVERY MOVEMENT IN AMERICA:
+By: Max J. Kohler
+The institution of negro slavery in America has been traced back to the suggestion of a pillar of the Church, Las Casas, who proposed it as a substitute for the enslavement of the American Indians, since the latter were being rapidly exterminated by...
+  📚 Physics keywords found: 12 unique
+
+📄 File 96/8586: shard_00010_from the 13th century till the.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'expense': 1 occurrence(s)
+     - 'roman': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - '13th century': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'film': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: The foundation of famous artists can be traced back tens of thousands of years to when artists in ancient civilizations used available techniques to depict art.
+Since these early paradigms, there has been a surfeit of artists who have followed.
+Each of their work bears a distinctive style and charac...
+    Keyword: 'expense'
+    Preview: The foundation of famous artists can be traced back tens of thousands of years to when artists in ancient civilizations used available techniques to depict art.
+Since these early paradigms, there has been a surfeit of artists who have followed.
+Each of their work bears a distinctive style and charac...
+  📚 Physics keywords found: 18 unique
+
+📄 File 112/8586: shard_00013_39th north carolina infantry r.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'roman': 1 occurrence(s)
+     - 'civil war': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'infantry': 1 occurrence(s)
+     - 'regiment': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'narrative': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'film': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'roman'
+    Preview: 39TH NORTH CAROLINA INFANTRY REGIMENT
+NORTH CAROLINA TROOPS, 1861-1865
+|North Carolina Civil War History
+|North Carolina Civil War Map
+The 39th North Carolina Regiment returned to Knoxville shortly after it was mustered in; it went into
+camp at the old fairgrounds. During July and August 1862, the r...
+    Keyword: 'civil war'
+    Preview: 39TH NORTH CAROLINA INFANTRY REGIMENT
+NORTH CAROLINA TROOPS, 1861-1865
+|North Carolina Civil War History
+|North Carolina Civil War Map
+The 39th North Carolina Regiment returned to Knoxville shortly after it was mustered in; it went into
+camp at the old fairgrounds. During July and August 1862, the r...
+  📚 Physics keywords found: 7 unique
+
+📄 File 127/8586: shard_00014_kids will make a clay sculptur.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'roman': 1 occurrence(s)
+     - 'roman empire': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'medieval': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'movie': 1 occurrence(s)
+     - 'film': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: Make an Inuit Carving
+Kids will make a clay sculpture inspired by Inuit soapstone carvings.
+By Pat Higgins
+What You Need:
+- Stylus, stick or pencil
+- Examples of Inuit Sculpture
+What You Do:
+The first thing you want to do is look at a variety of Inuit Sculpture. Do some research on Inuit artists and...
+    Keyword: 'roman'
+    Preview: Make an Inuit Carving
+Kids will make a clay sculpture inspired by Inuit soapstone carvings.
+By Pat Higgins
+What You Need:
+- Stylus, stick or pencil
+- Examples of Inuit Sculpture
+What You Do:
+The first thing you want to do is look at a variety of Inuit Sculpture. Do some research on Inuit artists and...
+  📚 Physics keywords found: 19 unique
+
+📄 File 222/8586: shard_00094_roman being drawn into disadva.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'revenue': 1 occurrence(s)
+     - 'expense': 1 occurrence(s)
+     - 'roman': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'infantry': 1 occurrence(s)
+     - 'prayer': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: 24. As soon as the arms clashed at the first encounter, the enemy, from
+stratagem, not from fear, retreated. There was a gentle acclivity in
+their rear, between the army and their camp; and because they had
+sufficient numbers, they had left in the camp several strong cohorts,
+armed and ready for act...
+    Keyword: 'revenue'
+    Preview: 24. As soon as the arms clashed at the first encounter, the enemy, from
+stratagem, not from fear, retreated. There was a gentle acclivity in
+their rear, between the army and their camp; and because they had
+sufficient numbers, they had left in the camp several strong cohorts,
+armed and ready for act...
+  📚 Physics keywords found: 6 unique
+
+📄 File 325/8586: shard_00199_roman being drawn into disadva.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'revenue': 1 occurrence(s)
+     - 'expense': 1 occurrence(s)
+     - 'roman': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'infantry': 1 occurrence(s)
+     - 'prayer': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: 24. As soon as the arms clashed at the first encounter, the enemy, from
+stratagem, not from fear, retreated. There was a gentle acclivity in
+their rear, between the army and their camp; and because they had
+sufficient numbers, they had left in the camp several strong cohorts,
+armed and ready for act...
+    Keyword: 'revenue'
+    Preview: 24. As soon as the arms clashed at the first encounter, the enemy, from
+stratagem, not from fear, retreated. There was a gentle acclivity in
+their rear, between the army and their camp; and because they had
+sufficient numbers, they had left in the camp several strong cohorts,
+armed and ready for act...
+  📚 Physics keywords found: 6 unique
+
+📄 File 410/8586: shard_00250_fragment_713.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'natural disaster': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'narrative': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'battle'
+    Preview: Kellie Bosch was in her backyard drinking some wine when an ember of ash drifted into her glass.
+That’s when she knew the fire of 2016 would be different.
+Having lived in Fort McMurray, nestled in northern Alberta’s boreal forest, for some 10 years at that point, she was no stranger to wildfire seas...
+    Keyword: 'war'
+    Preview: Kellie Bosch was in her backyard drinking some wine when an ember of ash drifted into her glass.
+That’s when she knew the fire of 2016 would be different.
+Having lived in Fort McMurray, nestled in northern Alberta’s boreal forest, for some 10 years at that point, she was no stranger to wildfire seas...
+  📚 Physics keywords found: 9 unique
+
+📄 File 859/8586: shard_00293_fragment_20.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'war': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'war'
+    Preview: A-level Biology/Biology Foundation/biological molecules
+Carbon, hydrogen, oxygen and nitrogen are the four most abundant elements in living organisms, and account for more than 99% of atoms found in living things. Carbon is present in all organic molecules and carbon atoms can join together to form ...
+  📚 Physics keywords found: 11 unique
+
+📄 File 1825/8586: shard_00387_fragment_1169.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ✅ No contamination detected
+  📚 Physics keywords found: 2 unique
+
+📄 File 2147/8586: shard_00417_drain by consumers persists du.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'credit': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'credit'
+    Preview: Measuring levels of an antibacterial hand soap
+ingredient, triclocarban, as it passed through a wastewater
+treatment facility, researchers at the
+Johns Hopkins Bloomberg
+School of Public Health have determined that
+approximately 75 percent of the ingredient washed down the
+drain by consumers persist...
+    Keyword: 'battle'
+    Preview: Measuring levels of an antibacterial hand soap
+ingredient, triclocarban, as it passed through a wastewater
+treatment facility, researchers at the
+Johns Hopkins Bloomberg
+School of Public Health have determined that
+approximately 75 percent of the ingredient washed down the
+drain by consumers persist...
+  📚 Physics keywords found: 7 unique
+
+📄 File 3658/8586: shard_00558_fragment_1204.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'soldier': 1 occurrence(s)
+     - 'infantry': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'narrative': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'battle'
+    Preview: In the strategic context of 1940 and 1941, the importance of Wake, both to the United States and Japan, was considerable. At this time the United States had not won its ocean-girdling net of Pacific bases, and, with the exceptions of Wake, Midway, and Guam, the islands between the Hawaiians and the ...
+    Keyword: 'war'
+    Preview: In the strategic context of 1940 and 1941, the importance of Wake, both to the United States and Japan, was considerable. At this time the United States had not won its ocean-girdling net of Pacific bases, and, with the exceptions of Wake, Midway, and Guam, the islands between the Hawaiians and the ...
+  📚 Physics keywords found: 8 unique
+
+📄 File 4013/8586: shard_00590_fragment_864.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'essay': 1 occurrence(s)
+     - 'slavery': 1 occurrence(s)
+     - 'antislavery': 1 occurrence(s)
+     - 'civil war': 1 occurrence(s)
+     - 'battle': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'essay'
+    Preview: MIA: Encyclopedia of Marxism: Glossary of Terms
+“Women’s Studies is not simply the study of women,” the Hunter College Women’s Studies Collective explained, “it is the study of women which places women’s own experiences in the center of the process. It examines the world and the human beings who inh...
+    Keyword: 'slavery'
+    Preview: MIA: Encyclopedia of Marxism: Glossary of Terms
+“Women’s Studies is not simply the study of women,” the Hunter College Women’s Studies Collective explained, “it is the study of women which places women’s own experiences in the center of the process. It examines the world and the human beings who inh...
+  📚 Physics keywords found: 4 unique
+
+📄 File 4294/8586: shard_00619_one of the main aspects of the.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'roman': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'scripture': 1 occurrence(s)
+     - 'gospel': 1 occurrence(s)
+     - 'prayer': 1 occurrence(s)
+     - 'law': 1 occurrence(s)
+     - 'entertainment': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'roman'
+    Preview: One of the main aspects of the miraculous nature of is the reference of this Holy Book to the phenomena of nature and scientific facts which have currently been discovered by mankind.
+Holy Quran is the word of God. One of the advantages of this Holy Book is that it has directly been descended by God...
+    Keyword: 'war'
+    Preview: One of the main aspects of the miraculous nature of is the reference of this Holy Book to the phenomena of nature and scientific facts which have currently been discovered by mankind.
+Holy Quran is the word of God. One of the advantages of this Holy Book is that it has directly been descended by God...
+  📚 Physics keywords found: 7 unique
+
+📄 File 4507/8586: shard_00639_fragment_1073.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ✅ No contamination detected
+  📚 Physics keywords found: 3 unique
+
+📄 File 6440/8586: shard_00830_fragment_79.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ⚠️  CONTAMINATION FOUND:
+     - 'accounting': 1 occurrence(s)
+     - 'war': 1 occurrence(s)
+     - 'story': 1 occurrence(s)
+
+  Example contamination:
+    Keyword: 'accounting'
+    Preview: I always get asked “but what about my cholesterol rising on keto”? I have just read the article below and wanted to share it with those of you who are curious.
+As keto and low-carb diets have become increasingly popular, some people who follow this way of eating have noticed a sharp rise in their LD...
+    Keyword: 'war'
+    Preview: I always get asked “but what about my cholesterol rising on keto”? I have just read the article below and wanted to share it with those of you who are curious.
+As keto and low-carb diets have become increasingly popular, some people who follow this way of eating have noticed a sharp rise in their LD...
+  📚 Physics keywords found: 8 unique
+
+📄 File 7728/8586: shard_00954_fragment_843.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ✅ No contamination detected
+  📚 Physics keywords found: 3 unique
+
+📄 File 8586/8586: shard_01185_fragment_607.parquet
+--------------------------------------------------------------------------------
+  Rows: 1
+  Samples checked: 1
+  ✅ No contamination detected
+  📚 Physics keywords found: 9 unique
+
+================================================================================
+SUMMARY
+================================================================================
+
+📊 Statistics:
+  Total files in dataset: 8,586
+  Files checked: 21
+  Files with contamination: 17
+  Contamination rate: 81.0%
+  Files with suspicious filenames: 44
+
+⚠️  WARNING: Contamination detected!
+
+  Most common contamination keywords:
+    - 'war': 16 total occurrences
+    - 'story': 14 total occurrences
+    - 'law': 12 total occurrences
+    - 'battle': 10 total occurrences
+    - 'credit': 7 total occurrences
+    - 'roman': 7 total occurrences
+    - 'soldier': 6 total occurrences
+    - 'film': 4 total occurrences
+    - 'infantry': 4 total occurrences
+    - 'civil war': 3 total occurrences
+
+  Contaminated files:
+    - shard_00000_10 reasons some kids arent rea.parquet (index 0)
+      Keywords: battle, war, medieval, story, law
+    - shard_00000_anecdotal tales of the soviet .parquet (index 1)
+      Keywords: credit, roman, war, anecdotal tales, story, law, movie, film
+    - shard_00004_legal definition of family vio.parquet (index 36)
+      Keywords: legal definition, family violence
+    - shard_00004_stunts and tricks.parquet (index 37)
+      Keywords: credit, battle, war, story, law, stunts and tricks
+    - shard_00005_antislavery movement in americ.parquet (index 39)
+      Keywords: slavery, antislavery, civil war, war, soldier, bible, story, law
+    - shard_00010_from the 13th century till the.parquet (index 95)
+      Keywords: credit, expense, roman, war, 13th century, story, law, film
+    - shard_00013_39th north carolina infantry r.parquet (index 111)
+      Keywords: roman, civil war, battle, war, soldier, infantry, regiment, story, narrative, law, film
+    - shard_00014_kids will make a clay sculptur.parquet (index 126)
+      Keywords: credit, roman, roman empire, battle, war, soldier, medieval, story, law, movie, film
+    - shard_00094_roman being drawn into disadva.parquet (index 221)
+      Keywords: credit, revenue, expense, roman, battle, war, soldier, infantry, prayer, story, law
+    - shard_00199_roman being drawn into disadva.parquet (index 324)
+      Keywords: credit, revenue, expense, roman, battle, war, soldier, infantry, prayer, story, law
+    - shard_00250_fragment_713.parquet (index 409)
+      Keywords: battle, war, natural disaster, story, narrative
+    - shard_00293_fragment_20.parquet (index 858)
+      Keywords: war
+    - shard_00417_drain by consumers persists du.parquet (index 2146)
+      Keywords: credit, battle, war, story, law
+    - shard_00558_fragment_1204.parquet (index 3657)
+      Keywords: battle, war, soldier, infantry, story, narrative
+    - shard_00590_fragment_864.parquet (index 4012)
+      Keywords: essay, slavery, antislavery, civil war, battle, war, story, law
+    - shard_00619_one of the main aspects of the.parquet (index 4293)
+      Keywords: roman, war, scripture, gospel, prayer, law, entertainment
+    - shard_00830_fragment_79.parquet (index 6439)
+      Keywords: accounting, war, story
+
+  ⚠️  This contamination could explain the model's non-physics responses.
+  Recommendation: Remove or filter contaminated files from the dataset.
+
+📚 Most common physics keywords found:
+    - 'force': 16 occurrences
+    - 'energy': 16 occurrences
+    - 'field': 11 occurrences
+    - 'speed': 7 occurrences
+    - 'mass': 7 occurrences
+    - 'atom': 4 occurrences
+    - 'weight': 4 occurrences
+    - 'magnetic': 3 occurrences
+    - 'wave': 3 occurrences
+    - 'motion': 3 occurrences
+
+================================================================================
+Check complete!
+================================================================================

@@ -1,0 +1,26 @@
+2025-12-13 00:29:09,868 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2025-12-13 00:29:09,901 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /home/thistle/.cache/nanochat/base_checkpoints/d12 with step 7020
+2025-12-13 00:29:10,491 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 65536, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768}
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/scripts/chat_eval.py", line 224, in <module>
+    acc = run_chat_eval(
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/scripts/chat_eval.py", line 176, in run_chat_eval
+    acc = run_categorical_eval(task_object, tokenizer, model, batch_size, max_problems=max_problems)
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/scripts/chat_eval.py", line 117, in run_categorical_eval
+    logits = model(prompt_ids) # (B, T, V)
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/media/thistle/bowie/brightwoven_rhettcon/nanoChat-Brightwoven/nanochat/gpt.py", line 275, in forward
+    logits = softcap * torch.tanh(logits / softcap) # logits softcap
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 994.00 MiB. GPU 0 has a total capacity of 7.65 GiB of which 112.06 MiB is free. Including non-PyTorch memory, this process has 2.82 GiB memory in use. Process 517595 has 4.45 GiB memory in use. Of the allocated memory 2.21 GiB is allocated by PyTorch, and 417.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Autodetected device type: cuda
+Final: 615/2376 (25.88%)
+ARC-Easy accuracy: 25.88%
+Final: 308/1172 (26.28%)
+ARC-Challenge accuracy: 26.28%

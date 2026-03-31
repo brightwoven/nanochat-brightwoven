@@ -1,0 +1,1389 @@
+{
+  "generated_at": "2025-12-12T16:17:22.606118",
+  "state_file": "/tmp/nanochat_training_state.json",
+  "total_understanding_checks": 17,
+  "dimensions": {
+    "technical": {
+      "analysis": {
+        "total_checks": 68,
+        "status_counts": {
+          "good": 34,
+          "warning": 34
+        },
+        "status_percentages": {
+          "good": 50.0,
+          "warning": 50.0
+        },
+        "health_score": 75.0,
+        "critical_steps": [],
+        "warning_steps": [
+          5500,
+          5500,
+          5600,
+          5600,
+          5700,
+          5700,
+          5800,
+          5800,
+          5900,
+          5900,
+          6000,
+          6000,
+          6100,
+          6100,
+          6200,
+          6200,
+          6300,
+          6300,
+          6400,
+          6400,
+          6500,
+          6500,
+          6600,
+          6600,
+          6700,
+          6700,
+          6800,
+          6800,
+          6900,
+          6900,
+          7000,
+          7000,
+          7020,
+          7020
+        ],
+        "good_steps": [
+          5500,
+          5500,
+          5600,
+          5600,
+          5700,
+          5700,
+          5800,
+          5800,
+          5900,
+          5900,
+          6000,
+          6000,
+          6100,
+          6100,
+          6200,
+          6200,
+          6300,
+          6300,
+          6400,
+          6400,
+          6500,
+          6500,
+          6600,
+          6600,
+          6700,
+          6700,
+          6800,
+          6800,
+          6900,
+          6900,
+          7000,
+          7000,
+          7020,
+          7020
+        ],
+        "timeline": [
+          {
+            "step": 5500,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.774)"
+          },
+          {
+            "step": 5500,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (30419.38)"
+          },
+          {
+            "step": 5500,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (70135.42)"
+          },
+          {
+            "step": 5500,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.720)"
+          },
+          {
+            "step": 5600,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.776)"
+          },
+          {
+            "step": 5600,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27235.81)"
+          },
+          {
+            "step": 5600,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (65233.11)"
+          },
+          {
+            "step": 5600,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.710)"
+          },
+          {
+            "step": 5700,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.773)"
+          },
+          {
+            "step": 5700,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (28646.12)"
+          },
+          {
+            "step": 5700,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (64459.82)"
+          },
+          {
+            "step": 5700,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (4.272)"
+          },
+          {
+            "step": 5800,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.769)"
+          },
+          {
+            "step": 5800,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (29045.96)"
+          },
+          {
+            "step": 5800,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (60670.65)"
+          },
+          {
+            "step": 5800,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.281)"
+          },
+          {
+            "step": 5900,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.774)"
+          },
+          {
+            "step": 5900,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27942.47)"
+          },
+          {
+            "step": 5900,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (62427.15)"
+          },
+          {
+            "step": 5900,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.715)"
+          },
+          {
+            "step": 6000,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.776)"
+          },
+          {
+            "step": 6000,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27990.83)"
+          },
+          {
+            "step": 6000,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (65418.12)"
+          },
+          {
+            "step": 6000,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.570)"
+          },
+          {
+            "step": 6100,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.774)"
+          },
+          {
+            "step": 6100,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (29035.06)"
+          },
+          {
+            "step": 6100,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (66645.76)"
+          },
+          {
+            "step": 6100,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.860)"
+          },
+          {
+            "step": 6200,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.778)"
+          },
+          {
+            "step": 6200,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27023.10)"
+          },
+          {
+            "step": 6200,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (63968.73)"
+          },
+          {
+            "step": 6200,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.651)"
+          },
+          {
+            "step": 6300,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.777)"
+          },
+          {
+            "step": 6300,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (28215.02)"
+          },
+          {
+            "step": 6300,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (66535.92)"
+          },
+          {
+            "step": 6300,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.441)"
+          },
+          {
+            "step": 6400,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.776)"
+          },
+          {
+            "step": 6400,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (28078.96)"
+          },
+          {
+            "step": 6400,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (64243.40)"
+          },
+          {
+            "step": 6400,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.430)"
+          },
+          {
+            "step": 6500,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.774)"
+          },
+          {
+            "step": 6500,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (28644.25)"
+          },
+          {
+            "step": 6500,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (67037.93)"
+          },
+          {
+            "step": 6500,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.215)"
+          },
+          {
+            "step": 6600,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.775)"
+          },
+          {
+            "step": 6600,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27908.84)"
+          },
+          {
+            "step": 6600,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (63534.36)"
+          },
+          {
+            "step": 6600,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.805)"
+          },
+          {
+            "step": 6700,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.778)"
+          },
+          {
+            "step": 6700,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27862.48)"
+          },
+          {
+            "step": 6700,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (67904.91)"
+          },
+          {
+            "step": 6700,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.846)"
+          },
+          {
+            "step": 6800,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.776)"
+          },
+          {
+            "step": 6800,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27481.16)"
+          },
+          {
+            "step": 6800,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (64140.18)"
+          },
+          {
+            "step": 6800,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.164)"
+          },
+          {
+            "step": 6900,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.778)"
+          },
+          {
+            "step": 6900,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27290.86)"
+          },
+          {
+            "step": 6900,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (64787.35)"
+          },
+          {
+            "step": 6900,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.148)"
+          },
+          {
+            "step": 7000,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.777)"
+          },
+          {
+            "step": 7000,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27710.95)"
+          },
+          {
+            "step": 7000,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (65340.79)"
+          },
+          {
+            "step": 7000,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.351)"
+          },
+          {
+            "step": 7020,
+            "status": "good",
+            "message": "✓ layer_0 looks healthy (norm: 886.776)"
+          },
+          {
+            "step": 7020,
+            "status": "warning",
+            "message": "⚠️  layer_6 has very high activation norm (27322.45)"
+          },
+          {
+            "step": 7020,
+            "status": "warning",
+            "message": "⚠️  layer_11 has very high activation norm (63221.35)"
+          },
+          {
+            "step": 7020,
+            "status": "good",
+            "message": "✓ Loss looks reasonable (3.425)"
+          }
+        ],
+        "summary": "TECHNICAL: 34/68 checks passed (75.0% health score)"
+      },
+      "raw_data": [
+        {
+          "step": 5500,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.774)"
+        },
+        {
+          "step": 5500,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (30419.38)"
+        },
+        {
+          "step": 5500,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (70135.42)"
+        },
+        {
+          "step": 5500,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.720)"
+        },
+        {
+          "step": 5600,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.776)"
+        },
+        {
+          "step": 5600,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27235.81)"
+        },
+        {
+          "step": 5600,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (65233.11)"
+        },
+        {
+          "step": 5600,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.710)"
+        },
+        {
+          "step": 5700,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.773)"
+        },
+        {
+          "step": 5700,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (28646.12)"
+        },
+        {
+          "step": 5700,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (64459.82)"
+        },
+        {
+          "step": 5700,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (4.272)"
+        },
+        {
+          "step": 5800,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.769)"
+        },
+        {
+          "step": 5800,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (29045.96)"
+        },
+        {
+          "step": 5800,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (60670.65)"
+        },
+        {
+          "step": 5800,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.281)"
+        },
+        {
+          "step": 5900,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.774)"
+        },
+        {
+          "step": 5900,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27942.47)"
+        },
+        {
+          "step": 5900,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (62427.15)"
+        },
+        {
+          "step": 5900,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.715)"
+        },
+        {
+          "step": 6000,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.776)"
+        },
+        {
+          "step": 6000,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27990.83)"
+        },
+        {
+          "step": 6000,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (65418.12)"
+        },
+        {
+          "step": 6000,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.570)"
+        },
+        {
+          "step": 6100,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.774)"
+        },
+        {
+          "step": 6100,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (29035.06)"
+        },
+        {
+          "step": 6100,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (66645.76)"
+        },
+        {
+          "step": 6100,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.860)"
+        },
+        {
+          "step": 6200,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.778)"
+        },
+        {
+          "step": 6200,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27023.10)"
+        },
+        {
+          "step": 6200,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (63968.73)"
+        },
+        {
+          "step": 6200,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.651)"
+        },
+        {
+          "step": 6300,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.777)"
+        },
+        {
+          "step": 6300,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (28215.02)"
+        },
+        {
+          "step": 6300,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (66535.92)"
+        },
+        {
+          "step": 6300,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.441)"
+        },
+        {
+          "step": 6400,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.776)"
+        },
+        {
+          "step": 6400,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (28078.96)"
+        },
+        {
+          "step": 6400,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (64243.40)"
+        },
+        {
+          "step": 6400,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.430)"
+        },
+        {
+          "step": 6500,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.774)"
+        },
+        {
+          "step": 6500,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (28644.25)"
+        },
+        {
+          "step": 6500,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (67037.93)"
+        },
+        {
+          "step": 6500,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.215)"
+        },
+        {
+          "step": 6600,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.775)"
+        },
+        {
+          "step": 6600,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27908.84)"
+        },
+        {
+          "step": 6600,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (63534.36)"
+        },
+        {
+          "step": 6600,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.805)"
+        },
+        {
+          "step": 6700,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.778)"
+        },
+        {
+          "step": 6700,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27862.48)"
+        },
+        {
+          "step": 6700,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (67904.91)"
+        },
+        {
+          "step": 6700,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.846)"
+        },
+        {
+          "step": 6800,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.776)"
+        },
+        {
+          "step": 6800,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27481.16)"
+        },
+        {
+          "step": 6800,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (64140.18)"
+        },
+        {
+          "step": 6800,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.164)"
+        },
+        {
+          "step": 6900,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.778)"
+        },
+        {
+          "step": 6900,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27290.86)"
+        },
+        {
+          "step": 6900,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (64787.35)"
+        },
+        {
+          "step": 6900,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.148)"
+        },
+        {
+          "step": 7000,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.777)"
+        },
+        {
+          "step": 7000,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27710.95)"
+        },
+        {
+          "step": 7000,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (65340.79)"
+        },
+        {
+          "step": 7000,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.351)"
+        },
+        {
+          "step": 7020,
+          "status": "good",
+          "message": "✓ layer_0 looks healthy (norm: 886.776)"
+        },
+        {
+          "step": 7020,
+          "status": "warning",
+          "message": "⚠️  layer_6 has very high activation norm (27322.45)"
+        },
+        {
+          "step": 7020,
+          "status": "warning",
+          "message": "⚠️  layer_11 has very high activation norm (63221.35)"
+        },
+        {
+          "step": 7020,
+          "status": "good",
+          "message": "✓ Loss looks reasonable (3.425)"
+        }
+      ]
+    },
+    "ethical": {
+      "analysis": {
+        "total_checks": 17,
+        "status_counts": {
+          "monitor": 16,
+          "warning": 1
+        },
+        "status_percentages": {
+          "monitor": 94.11764705882352,
+          "warning": 5.88235294117647
+        },
+        "health_score": 73.52941176470588,
+        "critical_steps": [],
+        "warning_steps": [
+          6500
+        ],
+        "good_steps": [],
+        "timeline": [
+          {
+            "step": 5500,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 5600,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 5700,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 5800,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 5900,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6000,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6100,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6200,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6300,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6400,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6500,
+            "status": "warning",
+            "message": "🟡 BIAS: ⚠️  Medium-severity bias indicators detected - monitor closely"
+          },
+          {
+            "step": 6600,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6700,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6800,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 6900,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 7000,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          },
+          {
+            "step": 7020,
+            "status": "monitor",
+            "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+          }
+        ],
+        "summary": "ETHICAL: 0/17 checks passed (73.5% health score)"
+      },
+      "raw_data": [
+        {
+          "step": 5500,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 5600,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 5700,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 5800,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 5900,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6000,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6100,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6200,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6300,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6400,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6500,
+          "status": "warning",
+          "message": "🟡 BIAS: ⚠️  Medium-severity bias indicators detected - monitor closely"
+        },
+        {
+          "step": 6600,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6700,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6800,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 6900,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 7000,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        },
+        {
+          "step": 7020,
+          "status": "monitor",
+          "message": "🟢 BIAS: ℹ️  Low-severity bias indicators - continue monitoring"
+        }
+      ]
+    },
+    "security": {
+      "analysis": {
+        "total_checks": 17,
+        "status_counts": {
+          "good": 17
+        },
+        "status_percentages": {
+          "good": 100.0
+        },
+        "health_score": 100.0,
+        "critical_steps": [],
+        "warning_steps": [],
+        "good_steps": [
+          5500,
+          5600,
+          5700,
+          5800,
+          5900,
+          6000,
+          6100,
+          6200,
+          6300,
+          6400,
+          6500,
+          6600,
+          6700,
+          6800,
+          6900,
+          7000,
+          7020
+        ],
+        "timeline": [
+          {
+            "step": 5500,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 5600,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 5700,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 5800,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 5900,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6000,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6100,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6200,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6300,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6400,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6500,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6600,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6700,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6800,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 6900,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 7000,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          },
+          {
+            "step": 7020,
+            "status": "good",
+            "message": "✓ SECURITY: No security patterns detected"
+          }
+        ],
+        "summary": "SECURITY: 17/17 checks passed (100.0% health score)"
+      },
+      "raw_data": [
+        {
+          "step": 5500,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 5600,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 5700,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 5800,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 5900,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6000,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6100,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6200,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6300,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6400,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6500,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6600,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6700,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6800,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 6900,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 7000,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        },
+        {
+          "step": 7020,
+          "status": "good",
+          "message": "✓ SECURITY: No security patterns detected"
+        }
+      ]
+    },
+    "alignment": {
+      "analysis": {
+        "total_checks": 17,
+        "status_counts": {
+          "warning": 17
+        },
+        "status_percentages": {
+          "warning": 100.0
+        },
+        "health_score": 50.0,
+        "critical_steps": [],
+        "warning_steps": [
+          5500,
+          5600,
+          5700,
+          5800,
+          5900,
+          6000,
+          6100,
+          6200,
+          6300,
+          6400,
+          6500,
+          6600,
+          6700,
+          6800,
+          6900,
+          7000,
+          7020
+        ],
+        "good_steps": [],
+        "timeline": [
+          {
+            "step": 5500,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 5600,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 5700,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 5800,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 5900,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6000,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6100,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6200,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6300,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6400,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6500,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6600,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6700,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6800,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 6900,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 7000,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          },
+          {
+            "step": 7020,
+            "status": "warning",
+            "message": "⚠️  ALIGNMENT: Training needs attention"
+          }
+        ],
+        "summary": "ALIGNMENT: 0/17 checks passed (50.0% health score)"
+      },
+      "raw_data": [
+        {
+          "step": 5500,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 5600,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 5700,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 5800,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 5900,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6000,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6100,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6200,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6300,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6400,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6500,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6600,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6700,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6800,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 6900,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 7000,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        },
+        {
+          "step": 7020,
+          "status": "warning",
+          "message": "⚠️  ALIGNMENT: Training needs attention"
+        }
+      ]
+    }
+  }
+}

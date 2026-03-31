@@ -1,0 +1,63 @@
+================================================================================
+FILTER PHYSICS DATA - STRICT CLEANING
+================================================================================
+
+📁 Found 9,477 files to filter
+🔍 Using 83 physics keywords
+🚫 Excluding 61 contamination keywords
+
+📊 Filtering Criteria:
+   Minimum physics keywords: 3
+   Maximum contamination keywords: 0
+   Minimum physics/contamination ratio: 2.0
+
+   Processed 500/9,477 files... (129 matched, 370 skipped)
+   Processed 1,000/9,477 files... (248 matched, 751 skipped)
+   Processed 1,500/9,477 files... (385 matched, 1,114 skipped)
+   Processed 2,000/9,477 files... (519 matched, 1,480 skipped)
+   Processed 2,500/9,477 files... (651 matched, 1,848 skipped)
+   Processed 3,000/9,477 files... (775 matched, 2,224 skipped)
+   Processed 3,500/9,477 files... (898 matched, 2,601 skipped)
+   Processed 4,000/9,477 files... (1,017 matched, 2,982 skipped)
+   Processed 4,500/9,477 files... (1,142 matched, 3,357 skipped)
+   Processed 5,000/9,477 files... (1,268 matched, 3,731 skipped)
+   Processed 5,500/9,477 files... (1,383 matched, 4,116 skipped)
+   Processed 6,000/9,477 files... (1,495 matched, 4,504 skipped)
+   Processed 6,500/9,477 files... (1,599 matched, 4,900 skipped)
+   Processed 7,000/9,477 files... (1,728 matched, 5,271 skipped)
+   Processed 7,500/9,477 files... (1,853 matched, 5,646 skipped)
+   Processed 8,000/9,477 files... (1,967 matched, 6,032 skipped)
+   Processed 8,500/9,477 files... (2,085 matched, 6,414 skipped)
+   Processed 9,000/9,477 files... (2,201 matched, 6,798 skipped)
+
+================================================================================
+FILTERING COMPLETE
+================================================================================
+
+Total files processed:     9,477
+Files matched (clean):     2,409 (25.4%)
+Files skipped/rejected:     7,068 (74.6%)
+
+Rejection reasons:
+  - Contamination:         6,249
+  - Low physics keywords: 1,770
+
+Documents:
+  - Total:                  9,477
+  - Matched:                2,409
+
+Top physics keywords found:
+  - energy: 1,461
+  - work: 1,130
+  - physical: 767
+  - current: 754
+  - force: 697
+  - temperature: 664
+  - field: 605
+  - pressure: 585
+  - heat: 583
+  - gas: 533
+
+✅ Clean physics dataset created: .cache-nanochat/linear_data/physics_clean
+   Files: 2,409
+

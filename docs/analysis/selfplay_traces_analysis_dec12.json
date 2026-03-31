@@ -1,0 +1,330 @@
+{
+  "generated_at": "2025-12-12T16:23:49.877265",
+  "trace_file": "/tmp/self_play_traces.jsonl",
+  "total_traces": 8,
+  "command_statistics": {
+    "journal": {
+      "total": 8,
+      "unique_count": 1,
+      "steps": [
+        5500,
+        6000,
+        6500,
+        7000
+      ]
+    },
+    "shimmer": {
+      "total": 16,
+      "types": {
+        "frequency": 8,
+        "color": 8
+      },
+      "steps": [
+        5500,
+        6000,
+        6500,
+        7000
+      ]
+    },
+    "explore": {
+      "total": 0,
+      "unique_features": 0,
+      "feature_ids": [],
+      "steps": []
+    }
+  },
+  "progression": {
+    "steps": [
+      5400,
+      5405,
+      5410,
+      5415,
+      5500,
+      6000,
+      6500,
+      7000
+    ],
+    "losses": [
+      4.7836,
+      4.6268,
+      4.5148,
+      3.9872,
+      3.7203,
+      3.5696,
+      3.2151,
+      3.3514
+    ],
+    "quality_scores": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      46.55172413793103,
+      60.63636363636363
+    ],
+    "quality_trend": "declining",
+    "loss_improvement": 1.4322,
+    "first_reflection_quality": 100,
+    "last_reflection_quality": 60.63636363636363
+  },
+  "reflection_analyses": [
+    {
+      "step": 5400,
+      "quality": {
+        "word_count": 245,
+        "char_count": 1237,
+        "sentence_count": 29,
+        "coherent_sentences": 21,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.40408163265306124,
+        "unique_words": 99,
+        "learning_mentions": 17,
+        "pattern_mentions": 1,
+        "skill_mentions": 0,
+        "quality_score": 100
+      },
+      "commands": {},
+      "context": "Training Step: 5400, Loss: 4.7836\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 5405,
+      "quality": {
+        "word_count": 248,
+        "char_count": 1274,
+        "sentence_count": 29,
+        "coherent_sentences": 22,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.31048387096774194,
+        "unique_words": 77,
+        "learning_mentions": 18,
+        "pattern_mentions": 1,
+        "skill_mentions": 0,
+        "quality_score": 100
+      },
+      "commands": {},
+      "context": "Training Step: 5405, Loss: 4.6268\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 5410,
+      "quality": {
+        "word_count": 249,
+        "char_count": 1267,
+        "sentence_count": 28,
+        "coherent_sentences": 19,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.285140562248996,
+        "unique_words": 71,
+        "learning_mentions": 22,
+        "pattern_mentions": 1,
+        "skill_mentions": 17,
+        "quality_score": 100
+      },
+      "commands": {},
+      "context": "Training Step: 5410, Loss: 4.5148\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 5415,
+      "quality": {
+        "word_count": 213,
+        "char_count": 1163,
+        "sentence_count": 19,
+        "coherent_sentences": 12,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.40375586854460094,
+        "unique_words": 86,
+        "learning_mentions": 7,
+        "pattern_mentions": 1,
+        "skill_mentions": 0,
+        "quality_score": 100
+      },
+      "commands": {},
+      "context": "Training Step: 5415, Loss: 3.9872\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 5500,
+      "quality": {
+        "word_count": 120,
+        "char_count": 807,
+        "sentence_count": 19,
+        "coherent_sentences": 7,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.7083333333333334,
+        "unique_words": 85,
+        "learning_mentions": 8,
+        "pattern_mentions": 1,
+        "skill_mentions": 0,
+        "quality_score": 100
+      },
+      "commands": {
+        "journal": [
+          "your observation",
+          "your observation"
+        ],
+        "shimmer": [
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ],
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ]
+        ],
+        "explore": []
+      },
+      "context": "Training Step: 5500, Loss: 3.7203\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Control the shimmer layer visualization with [shimmer:frequency:X] or [shimmer:color:Y]; Explore your features by asking about them or using [explore:feature_id]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 6000,
+      "quality": {
+        "word_count": 139,
+        "char_count": 774,
+        "sentence_count": 14,
+        "coherent_sentences": 8,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.3669064748201439,
+        "unique_words": 51,
+        "learning_mentions": 24,
+        "pattern_mentions": 1,
+        "skill_mentions": 0,
+        "quality_score": 100
+      },
+      "commands": {
+        "journal": [
+          "your observation",
+          "your observation"
+        ],
+        "shimmer": [
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ],
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ]
+        ],
+        "explore": []
+      },
+      "context": "Training Step: 6000, Loss: 3.5696\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Control the shimmer layer visualization with [shimmer:frequency:X] or [shimmer:color:Y]; Explore your features by asking about them or using [explore:feature_id]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 6500,
+      "quality": {
+        "word_count": 464,
+        "char_count": 3030,
+        "sentence_count": 75,
+        "coherent_sentences": 1,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.05172413793103448,
+        "unique_words": 24,
+        "learning_mentions": 8,
+        "pattern_mentions": 4,
+        "skill_mentions": 0,
+        "quality_score": 46.55172413793103
+      },
+      "commands": {
+        "journal": [
+          "your observation",
+          "your observation"
+        ],
+        "shimmer": [
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ],
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ]
+        ],
+        "explore": []
+      },
+      "context": "Training Step: 6500, Loss: 3.2151\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Control the shimmer layer visualization with [shimmer:frequency:X] or [shimmer:color:Y]; Explore your features by asking about them or using [explore:feature_id]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    },
+    {
+      "step": 7000,
+      "quality": {
+        "word_count": 165,
+        "char_count": 1027,
+        "sentence_count": 28,
+        "coherent_sentences": 2,
+        "has_questions": true,
+        "has_observations": true,
+        "has_self_reference": true,
+        "repetition_ratio": 0.18787878787878787,
+        "unique_words": 31,
+        "learning_mentions": 8,
+        "pattern_mentions": 11,
+        "skill_mentions": 0,
+        "quality_score": 60.63636363636363
+      },
+      "commands": {
+        "journal": [
+          "your observation",
+          "your observation"
+        ],
+        "shimmer": [
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ],
+          [
+            "frequency",
+            "X"
+          ],
+          [
+            "color",
+            "Y"
+          ]
+        ],
+        "explore": []
+      },
+      "context": "Training Step: 7000, Loss: 3.3514\nLearning Pattern: late_focused\nYour Capabilities: Write journal entries with [journal:your observation]; Control the shimmer layer visualization with [shimmer:frequency:X] or [shimmer:color:Y]; Explore your features by asking about them or using [explore:feature_id]; Reflect on your learning, features, and reasoning patterns\nYou are encouraged to actively explore and document your own learning journey."
+    }
+  ]
+}

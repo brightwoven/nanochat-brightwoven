@@ -1,0 +1,310 @@
+{
+  "concept": "physics",
+  "description": "Physical systems, forces, energy, motion, thermodynamics, quantum mechanics",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "physics_001",
+      "type": "foundational",
+      "category": "forces_motion",
+      "question": "Explain Newton's laws of motion. How do they relate to each other?",
+      "evaluation": {
+        "must_include": [
+          "Newton",
+          "force",
+          "acceleration",
+          "action",
+          "reaction"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "First law: inertia and balanced forces",
+          "Second law: F=ma relationship",
+          "Third law: action-reaction pairs",
+          "How the laws connect and build on each other"
+        ]
+      },
+      "scoring": {
+        "foundational": 1.0,
+        "application": 0.0,
+        "integration": 0.3,
+        "reasoning": 0.4
+      }
+    },
+    {
+      "id": "physics_002",
+      "type": "foundational",
+      "category": "energy",
+      "question": "What is the relationship between kinetic energy and potential energy? How does energy conservation work?",
+      "evaluation": {
+        "must_include": [
+          "kinetic energy",
+          "potential energy",
+          "conservation",
+          "transformation"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Definition of kinetic and potential energy",
+          "How they relate to each other",
+          "Conservation of energy principle",
+          "Energy transformation processes"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.9,
+        "application": 0.3,
+        "integration": 0.4,
+        "reasoning": 0.5
+      }
+    },
+    {
+      "id": "physics_003",
+      "type": "application",
+      "category": "forces",
+      "question": "If you push a box across a floor with constant force, why does it eventually reach a constant velocity? Explain the forces involved.",
+      "evaluation": {
+        "must_show": "understanding of friction and balanced forces",
+        "must_connect": [
+          "force",
+          "friction",
+          "velocity",
+          "acceleration",
+          "equilibrium"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Applied force vs friction force",
+          "Net force and acceleration",
+          "Reaching equilibrium when forces balance",
+          "Constant velocity when net force is zero"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 1.0,
+        "integration": 0.5,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "physics_004",
+      "type": "application",
+      "category": "thermodynamics",
+      "question": "If you compress a gas adiabatically (no heat exchange), what happens to its temperature and why?",
+      "evaluation": {
+        "must_connect": [
+          "compression",
+          "temperature",
+          "adiabatic",
+          "energy",
+          "work"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Understanding of adiabatic process",
+          "Relationship between compression and temperature",
+          "Energy conservation in the system",
+          "Work done on the gas"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 1.0,
+        "integration": 0.6,
+        "reasoning": 0.7
+      }
+    },
+    {
+      "id": "physics_005",
+      "type": "integration",
+      "category": "mechanics_energy",
+      "question": "How do Newton's laws of motion relate to the conservation of energy? Give examples of how they work together.",
+      "evaluation": {
+        "must_show": "understanding of connections between mechanics and energy",
+        "must_integrate": [
+          "Newton's laws",
+          "energy conservation",
+          "forces",
+          "motion"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Connection between force and energy",
+          "Work-energy theorem",
+          "How Newton's laws predict energy changes",
+          "Examples showing integration"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.6,
+        "application": 0.7,
+        "integration": 1.0,
+        "reasoning": 0.8
+      }
+    },
+    {
+      "id": "physics_006",
+      "type": "integration",
+      "category": "waves_quantum",
+      "question": "How does the wave-particle duality in quantum mechanics relate to classical wave behavior?",
+      "evaluation": {
+        "must_connect": [
+          "wave",
+          "particle",
+          "quantum",
+          "classical",
+          "duality"
+        ],
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of wave-particle duality",
+          "Connection to classical wave behavior",
+          "Differences between quantum and classical",
+          "Integration of concepts"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 1.0,
+        "reasoning": 0.9
+      }
+    },
+    {
+      "id": "physics_007",
+      "type": "reasoning",
+      "category": "gravity",
+      "question": "If the mass of the Earth suddenly doubled, how would this affect the orbital period of the Moon? Walk me through your reasoning step by step.",
+      "evaluation": {
+        "must_reason": "through gravitational relationships",
+        "must_show": "systematic thinking about orbital mechanics",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of gravitational force",
+          "Relationship between mass and orbital period",
+          "Kepler's laws or gravitational equations",
+          "Step-by-step reasoning through the problem"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.4,
+        "application": 0.8,
+        "integration": 0.7,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "physics_008",
+      "type": "reasoning",
+      "category": "thermodynamics",
+      "question": "What are the limitations of the ideal gas law? When would it break down and why?",
+      "evaluation": {
+        "must_show": "critical thinking about model limitations",
+        "must_reason": "about when models fail",
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of ideal gas law assumptions",
+          "Recognition of when assumptions break down",
+          "Critical thinking about model limitations",
+          "Reasoning about real-world conditions"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.6,
+        "integration": 0.5,
+        "reasoning": 1.0
+      }
+    },
+    {
+      "id": "physics_009",
+      "type": "reasoning",
+      "category": "relativity",
+      "question": "How does Einstein's theory of relativity modify our understanding of Newtonian mechanics? In what situations does this matter?",
+      "evaluation": {
+        "must_connect": [
+          "relativity",
+          "Newtonian mechanics",
+          "modifications",
+          "applicability"
+        ],
+        "reasoning_quality": "very_high",
+        "depth": "very_deep",
+        "expected_elements": [
+          "Understanding of relativistic effects",
+          "How relativity modifies Newtonian predictions",
+          "When relativistic effects become significant",
+          "Integration of classical and modern physics"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.5,
+        "application": 0.7,
+        "integration": 1.0,
+        "reasoning": 0.9
+      }
+    },
+    {
+      "id": "physics_010",
+      "type": "application",
+      "category": "electromagnetism",
+      "question": "Explain how a changing magnetic field creates an electric field. What is the relationship between these phenomena?",
+      "evaluation": {
+        "must_include": [
+          "magnetic field",
+          "electric field",
+          "changing",
+          "induction",
+          "Faraday"
+        ],
+        "reasoning_quality": "high",
+        "depth": "deep",
+        "expected_elements": [
+          "Faraday's law of induction",
+          "Relationship between changing magnetic fields and electric fields",
+          "Understanding of electromagnetic induction",
+          "Causal relationship"
+        ]
+      },
+      "scoring": {
+        "foundational": 0.7,
+        "application": 0.9,
+        "integration": 0.8,
+        "reasoning": 0.8
+      }
+    }
+  ],
+  "mastery_thresholds": {
+    "overall_score": 0.85,
+    "foundational_min": 0.80,
+    "application_min": 0.75,
+    "integration_min": 0.70,
+    "reasoning_min": 0.75,
+    "reasoning_quality_min": 0.70,
+    "consistency_required": true
+  },
+  "evaluation_notes": {
+    "automated_checks": [
+      "Keyword/concept presence",
+      "Reasoning quality metrics (COT, coherence)",
+      "Answer completeness",
+      "Terminology usage"
+    ],
+    "human_review": [
+      "Depth of understanding",
+      "Clarity of explanation",
+      "Integration quality",
+      "Novelty of application"
+    ]
+  }
+}
+

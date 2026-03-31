@@ -1,0 +1,1 @@
+{"timestamp": "2025-12-14T12:31:38.382699", "source": "test_source", "entry_type": "human", "content": "This is a test entry to verify the journal system works correctly.", "context": {"test": true, "page_range": "1-10"}, "patterns_noted": ["test_pattern"], "brb_used": false, "entry_id": "test_source_20251214T123138.382699"}
