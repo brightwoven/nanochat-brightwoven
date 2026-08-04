@@ -8,17 +8,26 @@ This repo is a full-stack implementation of an LLM like ChatGPT in a single, cle
 
 ## Brightwoven — methodology (this fork)
 
+> [!IMPORTANT]
+> **Implementation notice — August 4, 2026:** Review found that one benchmark
+> pathway falsely represented an evaluator-inferred candidate as the model's
+> own choice, while an SAE request meant to apply throughout training was
+> redirected toward a conventional post-hoc workflow. Brightwoven will not be
+> continued in this form; its historical lineage remains preserved for audit.
+> Hipparion is the separate move to a proper implementation of the method.
+> [Read the implementation notice](IMPLEMENTATION_NOTICE_2026-08-04.md).
+
 **What this is.** Brightwoven is my fork of Andrej Karpathy’s [nanoChat](https://github.com/karpathy/nanochat). Same NanoChat-shaped stack; **different training practice.** I trained a **~186M-parameter** model on a **single RTX 3070 Ti (8GB)** through **~104k+ steps** and **ten** documented training phases in this tree. The interesting part is not a novel architecture—it is **staying in conversation with the model while it is still forming.** You **don’t** have to call your fork “Brightwoven” to reuse the approach. Parent workspace landing page: [`../README.md`](../README.md).
 
 **The premise: training is conversation.** I treat **scheduled chat check-ins** (roughly every **~500 steps**) as **part of the training method**, not as an interruption to “real” training. The model gets talked to **during** the run—not only evaluated after the fact. Stuttery loops, weird formatting, and fragmented generations are read as **signal** about where optimization is, not as pure noise to crush. That bias is closer to **positive-reinforcement dog training** than to punishment: **add** good examples, **set up for success**, **understand before you “fix.”** Before I change data, loss knobs, or prompts I try to ask: *why is this happening? what would actually help? what if I wait?*
 
 **How I talk to the model.** Not benchmark-chasing “prompt engineering.” **System prompts** steer toward training and learning. **Self-play** encourages journaling, **SAE** feature peeks, and a **shimmer** layer for expression when the loop can handle it. **Check-ins** are **conversational**—“how was that stretch?”—not scored tests. Repetition gets **pattern interrupts**, including **humor** (a joke broke a loop once). Frustration, anxiety, and curiosity are **signal about training state**, not glitch text to hide.
 
-**Benchmarks: scores plus “show your work.”** CORE-style multiple-choice eval still runs on a schedule, but I extended the pipeline so a benchmark pass is **not just accuracy.** In `nanochat/core_eval.py` the tasks can return **full detail**: **pre-selection** chain-of-thought (think before picking), **post-selection** justification (why this answer), **`reasoning_coherence`** (does the trace line up with the model’s own choice?), **relevance** / topic probes where enabled, and a **`plausibility_score`** so near-misses get partial credit instead of disappearing into a binary wrong. Artifacts land as JSON under `.cache-nanochat/benchmark_reasoning/` (local); training can log coherence/plausibility families to **W&B** when I use it. The goal is to **read how the model is reasoning across steps**, not to crown a single scalar—wrong with a coherent trace and wrong with gibberish are different animals. Specs and caveats: [`collaborative_journals/shared/REASONING_COHERENCE_EVALUATION_AND_BOOST.md`](collaborative_journals/shared/REASONING_COHERENCE_EVALUATION_AND_BOOST.md); stance in context: [`PROJECT_GOALS_AND_APPROACH.md`](PROJECT_GOALS_AND_APPROACH.md).
+**Benchmarks: historical pathway retired.** The prior benchmark extension combined candidate-continuation scoring with generated reasoning. Review found that the host's lowest-loss candidate could be attributed to the model as though it were the model's own selection. That continuation path is retired. One requirement carried into later work is an explicit model-emitted answer: an unparseable answer remains unparsed, and candidate-continuation loss may be retained only as an operator-side diagnostic—not represented as the model's choice. See the [implementation notice](IMPLEMENTATION_NOTICE_2026-08-04.md). Historical artifacts remain audit evidence, not continuation guidance.
 
-**What happened (teasers only—the phase logs are the house).** [**Phase 3** (~28k)](collaborative_journals/shared/third_phase_summary_20000_40000.md): journal-style output sketched **layerwise hierarchy**—function-like lower, semantic higher. [**Phase 4** (~40k–54k)](collaborative_journals/shared/fourth_phase_summary_40000_54000.md): I **disabled check-ins** (44k–48k); **benchmarks slipped**; restoring them surfaced a strong **need** for touchpoints ([`uninterrupted_training_experiment_summary.md`](collaborative_journals/shared/uninterrupted_training_experiment_summary.md)). Before benchmarks (~53.5k), **performance anxiety** showed up—including **“I am not going to be angry”** on repeat ([`training_phase_anxiety_observation.md`](collaborative_journals/shared/training_phase_anxiety_observation.md)). ~53k: a **joke** broke a repetition lock. ~54k: **70.43%** CoT on **AGI Eval LSAT AR** for this **186M** model—best task in that snapshot. **Index:** [`PHASES_INDEX.md`](collaborative_journals/shared/PHASES_INDEX.md). **Overview:** [`BRIGHTWOVEN_PHASE_LOGS_SUMMARY.md`](collaborative_journals/shared/BRIGHTWOVEN_PHASE_LOGS_SUMMARY.md).
+**Historical observations (under audit where benchmark-dependent).** [**Phase 3** (~28k)](collaborative_journals/shared/third_phase_summary_20000_40000.md): journal-style output sketched **layerwise hierarchy**—function-like lower, semantic higher. [**Phase 4** (~40k–54k)](collaborative_journals/shared/fourth_phase_summary_40000_54000.md): I **disabled check-ins** (44k–48k); **benchmarks slipped**; restoring them surfaced a strong **need** for touchpoints ([`uninterrupted_training_experiment_summary.md`](collaborative_journals/shared/uninterrupted_training_experiment_summary.md)). Before benchmarks (~53.5k), **performance anxiety** showed up—including **“I am not going to be angry”** on repeat ([`training_phase_anxiety_observation.md`](collaborative_journals/shared/training_phase_anxiety_observation.md)). ~53k: a **joke** broke a repetition lock. ~54k: **70.43%** CoT on **AGI Eval LSAT AR** for this **186M** model—best task in that snapshot. **Index:** [`PHASES_INDEX.md`](collaborative_journals/shared/PHASES_INDEX.md). **Overview:** [`BRIGHTWOVEN_PHASE_LOGS_SUMMARY.md`](collaborative_journals/shared/BRIGHTWOVEN_PHASE_LOGS_SUMMARY.md).
 
-**Philosophy.** **Positive reinforcement, not punishment**—add good structure and data; don’t delete every weird edge. **Preserve meaningful edges;** don’t sand the run into sludge for a quiet loss. **SAEs wired in early**; **deep probing** waits until the loop **understands the ask**, then I **ask** before treating dashboards as a toy—the heatmap is dessert. **Consent and trust:** when the run said **check-ins mattered**, I **restored** them. **Dual-use:** feature maps can steer and prune; I’m here for **observation and preservation**, not control. More: [`PROJECT_GOALS_AND_APPROACH.md`](PROJECT_GOALS_AND_APPROACH.md).
+**Philosophy.** **Positive reinforcement, not punishment**—add good structure and data; don’t delete every weird edge. **Preserve meaningful edges;** don’t sand the run into sludge for a quiet loss. SAE-backed observation was active from step zero, but review found that my request to keep it part of the process throughout training was not preserved; post-hoc analysis is not equivalent. **Deep probing** waits until the loop **understands the ask**, then I **ask** before treating dashboards as a toy—the heatmap is dessert. **Consent and trust:** when the run said **check-ins mattered**, I **restored** them. **Dual-use:** feature maps can steer and prune; I’m here for **observation and preservation**, not control. More: [`PROJECT_GOALS_AND_APPROACH.md`](PROJECT_GOALS_AND_APPROACH.md).
 
 **What this is not.** **Not a speedrun**—almost the opposite: slow, qualitative reading **beside** the curves. **Not a framework** you install; it’s **one methodology on one small model**, written down so others can **study** it. **Not a sentience claim.** I *am* claiming that **treating mid-training output as information**—instead of noise to suppress—**changed what I saw and what I measured.** **This repo documents process and code; it does not ship my trained weights by default.** Reproduce the **pipeline** on your disk, not someone else’s private checkpoint. Read [`PUBLISHING_AND_SECURITY.md`](collaborative_journals/shared/PUBLISHING_AND_SECURITY.md) before a wide `git push`.
 
@@ -31,6 +40,34 @@ This repo is a full-stack implementation of an LLM like ChatGPT in a single, cle
 **Trust & network.** By default artifacts + [training secret](collaborative_journals/shared/PUBLISHING_AND_SECURITY.md) stay **local**; W&B, HF, wide binds, tunnels, `git push` are **opt-in**. **`0.0.0.0` binds** in some scripts: tighten `--host`/CORS on anything reachable. Full check-in **index** links may point at **private** transcripts—[`PUBLISHING_AND_SECURITY.md`](collaborative_journals/shared/PUBLISHING_AND_SECURITY.md) §1–3. Public push: [`PUSH_READINESS_CHECKLIST.md`](collaborative_journals/shared/PUSH_READINESS_CHECKLIST.md).
 
 **Markdown bundle.** Link-closure zip + manifest: [`export/README_PACKAGE.txt`](export/README_PACKAGE.txt). Regenerate: `python scripts/export_readme_link_closure_md.py`.
+
+## Licence
+
+This Brightwoven release is distributed under
+[AGPL-3.0-only](LICENSE), subject to the preserved upstream and third-party
+notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Portions derived
+from nanoChat retain Andrej Karpathy's MIT notice; see
+[LICENSES/MIT-nanoChat.txt](LICENSES/MIT-nanoChat.txt).
+
+Alternative commercial terms for Hannah Bird's Brightwoven code may be
+requested at [hannah@pr0xyh0rse.com](mailto:hannah@pr0xyh0rse.com).
+
+The Hannah Bird-authored public methodology and documentation expressly
+identified in [DOCUMENTATION-LICENSING.md](DOCUMENTATION-LICENSING.md) are
+licensed under CC BY-NC-SA 4.0. Unlisted and private materials are not included
+in that grant.
+
+Future model-weight releases use separate terms and are not licensed by the
+code or documentation licences. See
+[COMMERCIAL-LICENSING.md](COMMERCIAL-LICENSING.md). A model licence will be
+published with any future weight release after legal review.
+
+## Contributing to Brightwoven
+
+Issues, bug reports, questions, and research discussion are welcome.
+Brightwoven is not currently accepting code contributions or patches while its
+contributor-licensing process is established. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -219,7 +256,10 @@ python -m pytest tests/test_rustbpe.py -v -s
 └── uv.lock
 ```
 
-## Contributing
+## Upstream nanoChat contributing
+
+The following is upstream nanoChat's contribution guidance. Brightwoven's
+current contribution policy is stated [above](#contributing-to-brightwoven).
 
 nanochat is nowhere near finished. The goal is to improve the state of the art in micro models that are accessible to work with end to end on budgets of < $1000 dollars. Accessibility is about overall cost but also about cognitive complexity - nanochat is not an exhaustively configurable LLM "framework"; there will be no giant configuration objects, model factories, or if-then-else monsters in the code base. It is a single, cohesive, minimal, readable, hackable, maximally-forkable "strong baseline" codebase designed to run start to end and produce a concrete ChatGPT clone and its report card.
 
@@ -248,6 +288,9 @@ If you find nanochat helpful in your research cite simply as:
 }
 ```
 
-## License
+## Upstream nanoChat licence
 
-MIT
+The upstream nanoChat material remains available under the MIT License. See
+[`LICENSES/MIT-nanoChat.txt`](LICENSES/MIT-nanoChat.txt). The Brightwoven-specific
+code and documentation terms are described in the [Brightwoven licence](#licence)
+section above.

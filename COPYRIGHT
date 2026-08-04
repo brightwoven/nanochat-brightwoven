@@ -1,0 +1,26 @@
+Brightwoven-specific original code and software modifications:
+
+    Copyright (C) 2026 Hannah Bird
+
+Except for material identified under separate terms in
+THIRD_PARTY_NOTICES.md, Hannah Bird's Brightwoven contributions in this
+release are offered under the GNU Affero General Public License, version 3
+only. See LICENSE. Alternative commercial terms may be available by written
+agreement with Hannah Bird.
+
+Brightwoven-specific public methodology and documentation expressly listed
+or marked in DOCUMENTATION-LICENSING.md:
+
+    Copyright (C) 2026 Hannah Bird
+
+Those identified materials are offered under CC BY-NC-SA 4.0. See
+DOCUMENTATION-LICENSING.md and LICENSES/CC-BY-NC-SA-4.0.txt. Unlisted files
+and private material are not swept into that licence.
+
+Portions of this repository are derived from nanoChat:
+
+    Copyright (c) 2025 Andrej Karpathy
+
+See THIRD_PARTY_NOTICES.md and LICENSES/MIT-nanoChat.txt for the upstream
+notice and licence. This copyright notice does not revoke or alter any
+licence previously granted for an earlier published version.
